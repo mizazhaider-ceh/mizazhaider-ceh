@@ -4,7 +4,7 @@
   Telemetry, top-rated star counts and the snake refresh daily via GitHub Actions.
 -->
 <div align="center">
-<a href="https://www.mizazhaider-ceh.dev/"><img src="./assets/hero.svg" width="100%" align="top" alt="MIH X01 — Muhammad Izaz Haider · AI × Cybersecurity · Pentesting · Research"/></a>
+<a href="https://www.mizazhaider-ceh.dev/"><img src="./assets/hero-v2.svg" width="100%" align="top" alt="MIH X01 — Muhammad Izaz Haider · AI × Cybersecurity · Pentesting · Research"/></a>
 <img src="./assets/profile.svg" width="100%" align="top" alt="Operator profile: Muhammad Izaz Haider (MIHX01), penetration tester and bug bounty hunter on YesWeHack, BSc Cybersecurity at Howest, Belgium, founder of The PenTrix. Open to security roles. Experience: web pentesting, network and system pentesting, Linux, networking, server security, digital forensics, mobile security, scripting and code analysis."/>
 <img src="./assets/proof.svg" width="100%" align="top" alt="Proof: #1 in Web, CSCB 2026 Junior (1,669 pts) · #3 Junior and #26 of 806 nationally, CSCB 2026 (6,576 pts, 26 solves) · YesWeHack recognized hunter MIHX01 · two valid CWE-200 bounties on YesWeHack · 60/60 ECTS at Howest, first attempt"/>
 <img src="./assets/focus.svg" width="100%" align="top" alt="Current focus: AI × Cybersecurity · Offensive / Defensive Security · Research"/>
