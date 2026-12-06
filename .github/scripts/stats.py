@@ -1,20 +1,34 @@
 #!/usr/bin/env python3
-"""Render assets/stats.svg for the MIH X01 profile.
+"""Render the live parts of the MIH X01 profile.
 
-Live mode (used by the GitHub Action):
-    GITHUB_TOKEN=... python .github/scripts/stats.py --user mizazhaider-ceh
-Offline mode (seed render from a JSON snapshot):
-    python .github/scripts/stats.py --from-json snapshot.json
+  assets/stats.svg                  - telemetry card
+  assets/cards/featured-{1,2,3}.svg - top-rated repositories with live stars/forks
+
+Live mode (GitHub Action):  GITHUB_TOKEN=... python .github/scripts/stats.py
+Offline seed render:        python .github/scripts/stats.py --from-json snapshot.json
 
 Only public, owned, non-fork repositories are counted. No third-party
-stats service is involved, so the card never rate-limits or goes down.
+stats service is involved, so nothing here can rate-limit or go down.
 """
 import argparse
 import datetime as dt
 import json
 import os
 import urllib.request
-from xml.sax.saxutils import escape
+from xml.sax.saxutils import escape as esc
+
+LOGIN = "mizazhaider-ceh"
+FEATURED = [
+    ("Security-Books", "THE CYBERSECURITY LIBRARY",
+     "160+ hand-curated books, guides and resources across ethical hacking, pentesting, bug bounty, red and blue team, OSINT and malware analysis. Free and organized.",
+     ["library", "bug bounty", "red / blue team", "OSINT"]),
+    ("Ai-Terminal-X", "AI × LINUX TERMINAL",
+     "AI-powered Linux terminal assistant: natural language in, executable commands out, via Google Gemini, with safe-execution checks, suggestions and real-time feedback.",
+     ["Gemini", "Kali Linux", "NLP", "automation"]),
+    ("The-PenTrix-30-Days-of-Practical-Pentesting", "30-DAY PENTEST COURSE",
+     "The PenTrix 30-day practical penetration testing course: one hands-on lab a day, from reconnaissance to exploitation and reporting.",
+     ["training", "CTF", "ethical hacking", "labs"]),
+]
 
 QUERY = """
 query($login: String!, $cursor: String) {
@@ -26,8 +40,7 @@ query($login: String!, $cursor: String) {
       totalCount
       pageInfo { hasNextPage endCursor }
       nodes {
-        stargazerCount
-        forkCount
+        name stargazerCount forkCount
         languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
           edges { size node { name color } }
         }
@@ -37,13 +50,38 @@ query($login: String!, $cursor: String) {
 }
 """
 
+BG = "#0D1117"
+RED, RED2, GOLD, STEEL, MUTED, TEXT, SUB = "#E0242F", "#FF3B47", "#E3B341", "#2A2F38", "#9AA3AE", "#EEF1F4", "#C3CAD3"
+MONO = "'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace"
+SANS = "'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif"
+DEFS = f'''<defs>
+<linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".46" stop-color="#D8DCE2"/><stop offset=".54" stop-color="#8A929C"/><stop offset="1" stop-color="#F2F4F6"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF4C7"/><stop offset=".5" stop-color="#E3B341"/><stop offset=".55" stop-color="#A87A12"/><stop offset="1" stop-color="#F5D77A"/></linearGradient>
+<linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#161A21"/><stop offset="1" stop-color="#090B0F"/></linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{RED}" stop-opacity="0"/><stop offset=".5" stop-color="{RED2}"/><stop offset="1" stop-color="{RED}" stop-opacity="0"/></linearGradient>
+<linearGradient id="goldedge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{GOLD}" stop-opacity="0"/><stop offset=".5" stop-color="{GOLD}"/><stop offset="1" stop-color="{GOLD}" stop-opacity="0"/></linearGradient>
+<linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#fff" opacity=".045"/></pattern>
+</defs>'''
+
+
+def frame(w, h, body):
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">{DEFS}'
+            f'<rect width="{w}" height="{h}" fill="{BG}"/><rect width="{w}" height="{h}" fill="url(#dots)"/>{body}</svg>')
+
+
+def runner(x, y, w, h, rx, dur=9, seg=200, color=RED2):
+    per = 2 * (w + h)
+    return (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{rx}" fill="none" stroke="{color}" stroke-width="1.6" '
+            f'stroke-dasharray="{seg} {per}"><animate attributeName="stroke-dashoffset" from="0" to="-{per+seg}" '
+            f'dur="{dur}s" repeatCount="indefinite"/></rect>')
+
 
 def gql(token, variables):
     req = urllib.request.Request(
         "https://api.github.com/graphql",
         data=json.dumps({"query": QUERY, "variables": variables}).encode(),
-        headers={"Authorization": f"bearer {token}", "User-Agent": "mih-x01-stats"},
-    )
+        headers={"Authorization": f"bearer {token}", "User-Agent": "mih-x01-stats"})
     with urllib.request.urlopen(req, timeout=30) as r:
         payload = json.load(r)
     if "errors" in payload:
@@ -53,31 +91,25 @@ def gql(token, variables):
 
 def fetch(login, token):
     stars = forks = 0
-    langs = {}
-    cursor, user = None, None
+    langs, repos = {}, {}
+    cursor = user = None
     while True:
         user = gql(token, {"login": login, "cursor": cursor})
-        repos = user["repositories"]
-        for n in repos["nodes"]:
+        page = user["repositories"]
+        for n in page["nodes"]:
             stars += n["stargazerCount"]
             forks += n["forkCount"]
+            repos[n["name"]] = {"stars": n["stargazerCount"], "forks": n["forkCount"]}
             for e in n["languages"]["edges"]:
-                name = e["node"]["name"]
-                prev = langs.get(name, {"size": 0, "color": e["node"]["color"] or "#8B949E"})
-                prev["size"] += e["size"]
-                langs[name] = prev
-        if not repos["pageInfo"]["hasNextPage"]:
+                v = langs.setdefault(e["node"]["name"], {"size": 0, "color": e["node"]["color"] or "#8B949E"})
+                v["size"] += e["size"]
+        if not page["pageInfo"]["hasNextPage"]:
             break
-        cursor = repos["pageInfo"]["endCursor"]
-    return {
-        "stars": stars,
-        "forks": forks,
-        "repos": user["repositories"]["totalCount"],
-        "followers": user["followers"]["totalCount"],
-        "contributions": user["contributionsCollection"]["contributionCalendar"]["totalContributions"],
-        "languages": langs,
-        "lang_basis": "BY CODE SIZE",
-    }
+        cursor = page["pageInfo"]["endCursor"]
+    return {"stars": stars, "forks": forks, "repos": user["repositories"]["totalCount"],
+            "followers": user["followers"]["totalCount"],
+            "contributions": user["contributionsCollection"]["contributionCalendar"]["totalContributions"],
+            "languages": langs, "lang_basis": "BY CODE SIZE", "repo_map": repos}
 
 
 def fmt(n):
@@ -86,89 +118,103 @@ def fmt(n):
     return f"{n/1000:.1f}k" if n >= 10000 else f"{n:,}"
 
 
-def render(d):
-    W, H = 1200, 330
-    mono = "'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace"
-    sans = "'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif"
-    tiles = [
-        ("STARS EARNED", d["stars"], "across public repositories"),
-        ("FORKS", d["forks"], "community copies"),
-        ("PUBLIC REPOS", d["repos"], "tools · labs · guides"),
-        ("CONTRIBUTIONS", d.get("contributions"), "in the last 12 months"),
-        ("FOLLOWERS", d["followers"], "on GitHub"),
-    ]
-    out = [f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">
-<defs>
-  <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#FFFFFF"/><stop offset=".48" stop-color="#C9CED6"/>
-    <stop offset=".52" stop-color="#8A929C"/><stop offset="1" stop-color="#E9ECF0"/>
-  </linearGradient>
-  <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#11141A"/><stop offset="1" stop-color="#07080B"/>
-  </linearGradient>
-  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="#E0242F" stop-opacity="0"/><stop offset=".5" stop-color="#FF3B47"/>
-    <stop offset="1" stop-color="#E0242F" stop-opacity="0"/>
-  </linearGradient>
-</defs>
-<rect x="1" y="1" width="{W-2}" height="{H-2}" rx="18" fill="url(#panel)" stroke="#2A2F38"/>
-<rect x="1" y="1" width="{W-2}" height="{H-2}" rx="18" fill="none" stroke="#E0242F" stroke-width="1.5"
-      stroke-dasharray="180 {2*(W+H)}" opacity=".9">
-  <animate attributeName="stroke-dashoffset" from="0" to="-{2*(W+H)+180}" dur="9s" repeatCount="indefinite"/>
-</rect>
-<text x="36" y="46" font-family="{mono}" font-size="13" letter-spacing="3" fill="#E0242F">// TELEMETRY.LIVE</text>
-<circle cx="1150" cy="41" r="5" fill="#E0242F"><animate attributeName="opacity" values="1;.2;1" dur="1.6s" repeatCount="indefinite"/></circle>
-<text x="1136" y="46" text-anchor="end" font-family="{mono}" font-size="12" fill="#6E7681">synced {escape(d["updated"])}</text>
-''']
-    tw, gap, x0, y0 = 216, 12, 36, 70
+def wrap(text, n):
+    out, cur = [], ""
+    for w in text.split():
+        if len(cur) + len(w) + 1 > n:
+            out.append(cur); cur = w
+        else:
+            cur = f"{cur} {w}".strip()
+    return out + ([cur] if cur else [])
+
+
+def render_stats(d):
+    W, H = 1200, 382
+    out = [f'<rect x="24" y="8" width="1152" height="{H-32}" rx="18" fill="url(#panel)" stroke="{STEEL}"/>',
+           runner(24, 8, 1152, H - 32, 18),
+           f'<text x="56" y="52" font-family="{MONO}" font-size="14" font-weight="700" letter-spacing="3" fill="{RED2}">// TELEMETRY.LIVE</text>',
+           f'<circle cx="1144" cy="47" r="6" fill="{RED2}"><animate attributeName="opacity" values="1;.2;1" dur="1.6s" repeatCount="indefinite"/></circle>',
+           f'<text x="1128" y="52" text-anchor="end" font-family="{MONO}" font-size="13" fill="{MUTED}">auto-synced {esc(d["updated"])}</text>']
+    tiles = [("STARS EARNED", d["stars"], "across public repos"), ("FORKS", d["forks"], "community copies"),
+             ("PUBLIC REPOS", d["repos"], "tools · labs · guides"), ("CONTRIBUTIONS", d.get("contributions"), "last 12 months"),
+             ("FOLLOWERS", d["followers"], "on GitHub")]
+    tw, gap, x0, y0 = 208, 12, 56, 76
     for i, (label, val, sub) in enumerate(tiles):
         x = x0 + i * (tw + gap)
         b = f"{0.15 + i*0.12:.2f}s"
-        out.append(f'''<g opacity="0">
-  <animate attributeName="opacity" from="0" to="1" begin="{b}" dur=".6s" fill="freeze"/>
-  <animateTransform attributeName="transform" type="translate" from="0 14" to="0 0" begin="{b}" dur=".6s" fill="freeze"/>
-  <rect x="{x}" y="{y0}" width="{tw}" height="118" rx="12" fill="#0B0D11" stroke="#2A2F38"/>
-  <rect x="{x}" y="{y0}" width="{tw}" height="3" rx="1.5" fill="url(#edge)"/>
-  <text x="{x+18}" y="{y0+30}" font-family="{mono}" font-size="11.5" letter-spacing="2" fill="#8B949E">{label}</text>
-  <text x="{x+18}" y="{y0+80}" font-family="{sans}" font-size="42" font-weight="800" fill="url(#silver)">{fmt(val)}</text>
-  <text x="{x+18}" y="{y0+104}" font-family="{mono}" font-size="11" fill="#6E7681">{escape(sub)}</text>
-</g>''')
-    # language bar
+        out.append(f'''<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="{b}" dur=".6s" fill="freeze"/>
+<animateTransform attributeName="transform" type="translate" from="0 14" to="0 0" begin="{b}" dur=".6s" fill="freeze"/>
+<rect x="{x}" y="{y0}" width="{tw}" height="132" rx="12" fill="#0B0D11" stroke="{STEEL}"/>
+<rect x="{x+20}" y="{y0}" width="{tw-40}" height="3" fill="url(#edge)"/>
+<text x="{x+20}" y="{y0+32}" font-family="{MONO}" font-size="12.5" font-weight="700" letter-spacing="2" fill="{MUTED}">{label}</text>
+<text x="{x+20}" y="{y0+88}" font-family="{SANS}" font-size="48" font-weight="900" fill="url(#silver)">{fmt(val)}</text>
+<text x="{x+20}" y="{y0+114}" font-family="{MONO}" font-size="12.5" fill="{SUB}">{esc(sub)}</text></g>''')
     langs = sorted(d["languages"].items(), key=lambda kv: -kv[1]["size"])
     top, rest = langs[:7], langs[7:]
     total = sum(v["size"] for _, v in langs) or 1
     if rest:
         top.append(("Other", {"size": sum(v["size"] for _, v in rest), "color": "#4B5260"}))
-    by = 232
-    out.append(f'<text x="36" y="{by-12}" font-family="{mono}" font-size="11.5" letter-spacing="2" fill="#8B949E">TOP LANGUAGES · {escape(d["lang_basis"])}</text>')
-    out.append(f'<clipPath id="barclip"><rect x="36" y="{by}" width="1128" height="14" rx="7"/></clipPath>')
-    out.append(f'<rect x="36" y="{by}" width="1128" height="14" rx="7" fill="#1A1E25"/>')
-    out.append('<g clip-path="url(#barclip)">')
-    x = 36.0
+    by = 254
+    out.append(f'<text x="56" y="{by-14}" font-family="{MONO}" font-size="12.5" font-weight="700" letter-spacing="2" fill="{MUTED}">TOP LANGUAGES · {esc(d["lang_basis"])}</text>')
+    out.append(f'<clipPath id="barclip"><rect x="56" y="{by}" width="1088" height="14" rx="7"/></clipPath>'
+               f'<rect x="56" y="{by}" width="1088" height="14" rx="7" fill="#1A1E25"/><g clip-path="url(#barclip)">')
+    x = 56.0
     for i, (name, v) in enumerate(top):
-        w = 1128 * v["size"] / total
-        out.append(f'<rect x="{x:.1f}" y="{by}" width="0" height="14" fill="{v["color"]}">'
-                   f'<animate attributeName="width" from="0" to="{max(w-1.5,0.5):.1f}" begin="{0.8+i*0.12:.2f}s" dur=".8s" fill="freeze"/></rect>')
+        w = 1088 * v["size"] / total
+        out.append(f'<rect x="{x:.1f}" y="{by}" width="0" height="14" fill="{v["color"]}"><animate attributeName="width" from="0" to="{max(w-1.5, .5):.1f}" begin="{0.8+i*0.12:.2f}s" dur=".8s" fill="freeze"/></rect>')
         x += w
     out.append('</g>')
-    lx, ly = 36, by + 46
     for i, (name, v) in enumerate(top):
-        pct = 100 * v["size"] / total
-        cx = lx + (i % 4) * 282
-        cy = ly + (i // 4) * 26
-        out.append(f'<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="{1.2+i*0.08:.2f}s" dur=".5s" fill="freeze"/>'
-                   f'<circle cx="{cx+6}" cy="{cy-4}" r="6" fill="{v["color"]}"/>'
-                   f'<text x="{cx+20}" y="{cy}" font-family="{sans}" font-size="14" fill="#E6E9ED">{escape(name)}'
-                   f'<tspan fill="#6E7681" font-family="{mono}" font-size="12">  {pct:.1f}%</tspan></text></g>')
-    out.append("</svg>")
-    return "\n".join(out)
+        cx, cy = 56 + (i % 4) * 272, by + 48 + (i // 4) * 30
+        out.append(f'<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="{1.2+i*.08:.2f}s" dur=".5s" fill="freeze"/>'
+                   f'<circle cx="{cx+7}" cy="{cy-5}" r="7" fill="{v["color"]}"/>'
+                   f'<text x="{cx+22}" y="{cy}" font-family="{SANS}" font-size="16" fill="{TEXT}">{esc(name)}'
+                   f'<tspan fill="{MUTED}" font-family="{MONO}" font-size="13">  {100*v["size"]/total:.1f}%</tspan></text></g>')
+    return frame(W, H, "".join(out))
+
+
+def render_featured(rank, name, kicker, desc, tags, info):
+    W, H = 1200, 262
+    x, y, w, h = 24, 8, 1152, 236
+    gold = rank == 1
+    acc = GOLD if gold else RED2
+    fill = "url(#gold)" if gold else "url(#silver)"
+    edge = "url(#goldedge)" if gold else "url(#edge)"
+    cy = y + h / 2
+    lines = "".join(f'<text x="196" y="{y+122+j*27}" font-family="{SANS}" font-size="17" fill="{SUB}">{esc(l)}</text>'
+                    for j, l in enumerate(wrap(desc, 76)[:3]))
+    tx, tg = 196, []
+    for t in tags:
+        tw = len(t) * 8.1 + 26
+        tg.append(f'<rect x="{tx:.0f}" y="{y+h-46}" width="{tw:.0f}" height="28" rx="14" fill="#14171D" stroke="{STEEL}"/>'
+                  f'<text x="{tx+tw/2:.0f}" y="{y+h-27}" text-anchor="middle" font-family="{MONO}" font-size="13" fill="#D3D8DF">{esc(t)}</text>')
+        tx += tw + 9
+    disp = name.replace("-of-Practical-Pentesting", "")
+    body = f'''
+<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="18" fill="url(#panel)" stroke="{STEEL}"/>
+<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="18" fill="url(#sheen)"><animate attributeName="x" values="{x-w};{x+w}" dur="6s" begin="{rank*.8}s" repeatCount="indefinite"/></rect>
+<rect x="{x+28}" y="{y}" width="{w-56}" height="3" fill="{edge}"/>
+<circle cx="110" cy="{cy}" r="56" fill="#0B0D11" stroke="{acc}" stroke-opacity=".3" stroke-width="2"/>
+<circle cx="110" cy="{cy}" r="56" fill="none" stroke="{acc}" stroke-width="3" stroke-linecap="round" stroke-dasharray="60 292"><animateTransform attributeName="transform" type="rotate" from="0 110 {cy}" to="360 110 {cy}" dur="6s" repeatCount="indefinite"/></circle>
+<text x="110" y="{cy+8}" text-anchor="middle" font-family="{SANS}" font-size="46" font-weight="900" fill="{fill}">#{rank}</text>
+<text x="110" y="{cy+34}" text-anchor="middle" font-family="{MONO}" font-size="10.5" font-weight="700" letter-spacing="2" fill="{acc}">TOP RATED</text>
+<text x="196" y="{y+46}" font-family="{MONO}" font-size="13" font-weight="700" letter-spacing="2.5" fill="{acc}">{esc(kicker)}</text>
+<text x="196" y="{y+88}" font-family="{SANS}" font-size="34" font-weight="900" fill="url(#silver)">{esc(disp)}</text>
+{lines}{"".join(tg)}
+<line x1="944" y1="{y+30}" x2="944" y2="{y+h-30}" stroke="{STEEL}"/>
+<text x="1144" y="{y+58}" text-anchor="end" font-family="{MONO}" font-size="12.5" font-weight="700" letter-spacing="2" fill="{MUTED}">STARS · LIVE</text>
+<text x="1144" y="{y+118}" text-anchor="end" font-family="{SANS}" font-size="56" font-weight="900" fill="{fill}">★ {fmt(info.get("stars"))}</text>
+<text x="1144" y="{y+168}" text-anchor="end" font-family="{MONO}" font-size="12.5" font-weight="700" letter-spacing="2" fill="{MUTED}">FORKS</text>
+<text x="1144" y="{y+206}" text-anchor="end" font-family="{SANS}" font-size="32" font-weight="800" fill="url(#silver)">{fmt(info.get("forks"))}</text>
+{runner(x, y, w, h, 18, dur=9, seg=240, color=acc)}'''
+    return frame(W, H, body)
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--user", default="mizazhaider-ceh")
+    ap.add_argument("--user", default=LOGIN)
     ap.add_argument("--from-json")
-    ap.add_argument("--out", default="assets/stats.svg")
+    ap.add_argument("--root", default=".")
     a = ap.parse_args()
     if a.from_json:
         with open(a.from_json) as f:
@@ -179,10 +225,13 @@ def main():
             raise SystemExit("GITHUB_TOKEN is required in live mode")
         d = fetch(a.user, token)
     d.setdefault("updated", dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"))
-    os.makedirs(os.path.dirname(a.out) or ".", exist_ok=True)
-    with open(a.out, "w") as f:
-        f.write(render(d))
-    print(f"wrote {a.out}: {d['stars']} stars, {d['repos']} repos")
+    os.makedirs(f"{a.root}/assets/cards", exist_ok=True)
+    with open(f"{a.root}/assets/stats.svg", "w") as f:
+        f.write(render_stats(d))
+    for rank, (name, kicker, desc, tags) in enumerate(FEATURED, start=1):
+        with open(f"{a.root}/assets/cards/featured-{rank}.svg", "w") as f:
+            f.write(render_featured(rank, name, kicker, desc, tags, d.get("repo_map", {}).get(name, {})))
+    print(f"telemetry: {d['stars']} stars · {d['repos']} repos · {d.get('contributions')} contributions")
 
 
 if __name__ == "__main__":

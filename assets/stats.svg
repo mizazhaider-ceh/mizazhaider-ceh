@@ -1,90 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330">
-<defs>
-  <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#FFFFFF"/><stop offset=".48" stop-color="#C9CED6"/>
-    <stop offset=".52" stop-color="#8A929C"/><stop offset="1" stop-color="#E9ECF0"/>
-  </linearGradient>
-  <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#11141A"/><stop offset="1" stop-color="#07080B"/>
-  </linearGradient>
-  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="#E0242F" stop-opacity="0"/><stop offset=".5" stop-color="#FF3B47"/>
-    <stop offset="1" stop-color="#E0242F" stop-opacity="0"/>
-  </linearGradient>
-</defs>
-<rect x="1" y="1" width="1198" height="328" rx="18" fill="url(#panel)" stroke="#2A2F38"/>
-<rect x="1" y="1" width="1198" height="328" rx="18" fill="none" stroke="#E0242F" stroke-width="1.5"
-      stroke-dasharray="180 3060" opacity=".9">
-  <animate attributeName="stroke-dashoffset" from="0" to="-3240" dur="9s" repeatCount="indefinite"/>
-</rect>
-<text x="36" y="46" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="13" letter-spacing="3" fill="#E0242F">// TELEMETRY.LIVE</text>
-<circle cx="1150" cy="41" r="5" fill="#E0242F"><animate attributeName="opacity" values="1;.2;1" dur="1.6s" repeatCount="indefinite"/></circle>
-<text x="1136" y="46" text-anchor="end" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12" fill="#6E7681">synced 2026-12-06 01:54 UTC</text>
-
-<g opacity="0">
-  <animate attributeName="opacity" from="0" to="1" begin="0.15s" dur=".6s" fill="freeze"/>
-  <animateTransform attributeName="transform" type="translate" from="0 14" to="0 0" begin="0.15s" dur=".6s" fill="freeze"/>
-  <rect x="36" y="70" width="216" height="118" rx="12" fill="#0B0D11" stroke="#2A2F38"/>
-  <rect x="36" y="70" width="216" height="3" rx="1.5" fill="url(#edge)"/>
-  <text x="54" y="100" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="11.5" letter-spacing="2" fill="#8B949E">STARS EARNED</text>
-  <text x="54" y="150" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="42" font-weight="800" fill="url(#silver)">284</text>
-  <text x="54" y="174" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="11" fill="#6E7681">across public repositories</text>
-</g>
-<g opacity="0">
-  <animate attributeName="opacity" from="0" to="1" begin="0.27s" dur=".6s" fill="freeze"/>
-  <animateTransform attributeName="transform" type="translate" from="0 14" to="0 0" begin="0.27s" dur=".6s" fill="freeze"/>
-  <rect x="264" y="70" width="216" height="118" rx="12" fill="#0B0D11" stroke="#2A2F38"/>
-  <rect x="264" y="70" width="216" height="3" rx="1.5" fill="url(#edge)"/>
-  <text x="282" y="100" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="11.5" letter-spacing="2" fill="#8B949E">FORKS</text>
-  <text x="282" y="150" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="42" font-weight="800" fill="url(#silver)">70</text>
-  <text x="282" y="174" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="11" fill="#6E7681">community copies</text>
-</g>
-<g opacity="0">
-  <animate attributeName="opacity" from="0" to="1" begin="0.39s" dur=".6s" fill="freeze"/>
-  <animateTransform attributeName="transform" type="translate" from="0 14" to="0 0" begin="0.39s" dur=".6s" fill="freeze"/>
-  <rect x="492" y="70" width="216" height="118" rx="12" fill="#0B0D11" stroke="#2A2F38"/>
-  <rect x="492" y="70" width="216" height="3" rx="1.5" fill="url(#edge)"/>
-  <text x="510" y="100" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="11.5" letter-spacing="2" fill="#8B949E">PUBLIC REPOS</text>
-  <text x="510" y="150" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="42" font-weight="800" fill="url(#silver)">76</text>
-  <text x="510" y="174" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="11" fill="#6E7681">tools · labs · guides</text>
-</g>
-<g opacity="0">
-  <animate attributeName="opacity" from="0" to="1" begin="0.51s" dur=".6s" fill="freeze"/>
-  <animateTransform attributeName="transform" type="translate" from="0 14" to="0 0" begin="0.51s" dur=".6s" fill="freeze"/>
-  <rect x="720" y="70" width="216" height="118" rx="12" fill="#0B0D11" stroke="#2A2F38"/>
-  <rect x="720" y="70" width="216" height="3" rx="1.5" fill="url(#edge)"/>
-  <text x="738" y="100" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="11.5" letter-spacing="2" fill="#8B949E">CONTRIBUTIONS</text>
-  <text x="738" y="150" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="42" font-weight="800" fill="url(#silver)">1,169</text>
-  <text x="738" y="174" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="11" fill="#6E7681">in the last 12 months</text>
-</g>
-<g opacity="0">
-  <animate attributeName="opacity" from="0" to="1" begin="0.63s" dur=".6s" fill="freeze"/>
-  <animateTransform attributeName="transform" type="translate" from="0 14" to="0 0" begin="0.63s" dur=".6s" fill="freeze"/>
-  <rect x="948" y="70" width="216" height="118" rx="12" fill="#0B0D11" stroke="#2A2F38"/>
-  <rect x="948" y="70" width="216" height="3" rx="1.5" fill="url(#edge)"/>
-  <text x="966" y="100" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="11.5" letter-spacing="2" fill="#8B949E">FOLLOWERS</text>
-  <text x="966" y="150" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="42" font-weight="800" fill="url(#silver)">62</text>
-  <text x="966" y="174" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="11" fill="#6E7681">on GitHub</text>
-</g>
-<text x="36" y="220" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="11.5" letter-spacing="2" fill="#8B949E">TOP LANGUAGES · BY CODE SIZE</text>
-<clipPath id="barclip"><rect x="36" y="232" width="1128" height="14" rx="7"/></clipPath>
-<rect x="36" y="232" width="1128" height="14" rx="7" fill="#1A1E25"/>
-<g clip-path="url(#barclip)">
-<rect x="36.0" y="232" width="0" height="14" fill="#f1e05a"><animate attributeName="width" from="0" to="401.7" begin="0.80s" dur=".8s" fill="freeze"/></rect>
-<rect x="439.2" y="232" width="0" height="14" fill="#3178c6"><animate attributeName="width" from="0" to="281.9" begin="0.92s" dur=".8s" fill="freeze"/></rect>
-<rect x="722.6" y="232" width="0" height="14" fill="#e34c26"><animate attributeName="width" from="0" to="180.3" begin="1.04s" dur=".8s" fill="freeze"/></rect>
-<rect x="904.4" y="232" width="0" height="14" fill="#3572A5"><animate attributeName="width" from="0" to="160.5" begin="1.16s" dur=".8s" fill="freeze"/></rect>
-<rect x="1066.4" y="232" width="0" height="14" fill="#663399"><animate attributeName="width" from="0" to="49.3" begin="1.28s" dur=".8s" fill="freeze"/></rect>
-<rect x="1117.2" y="232" width="0" height="14" fill="#fcb32c"><animate attributeName="width" from="0" to="23.0" begin="1.40s" dur=".8s" fill="freeze"/></rect>
-<rect x="1141.7" y="232" width="0" height="14" fill="#c6538c"><animate attributeName="width" from="0" to="9.8" begin="1.52s" dur=".8s" fill="freeze"/></rect>
-<rect x="1153.0" y="232" width="0" height="14" fill="#4B5260"><animate attributeName="width" from="0" to="9.5" begin="1.64s" dur=".8s" fill="freeze"/></rect>
-</g>
-<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.20s" dur=".5s" fill="freeze"/><circle cx="42" cy="274" r="6" fill="#f1e05a"/><text x="56" y="278" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#E6E9ED">JavaScript<tspan fill="#6E7681" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12">  35.7%</tspan></text></g>
-<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.28s" dur=".5s" fill="freeze"/><circle cx="324" cy="274" r="6" fill="#3178c6"/><text x="338" y="278" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#E6E9ED">TypeScript<tspan fill="#6E7681" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12">  25.1%</tspan></text></g>
-<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.36s" dur=".5s" fill="freeze"/><circle cx="606" cy="274" r="6" fill="#e34c26"/><text x="620" y="278" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#E6E9ED">HTML<tspan fill="#6E7681" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12">  16.1%</tspan></text></g>
-<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.44s" dur=".5s" fill="freeze"/><circle cx="888" cy="274" r="6" fill="#3572A5"/><text x="902" y="278" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#E6E9ED">Python<tspan fill="#6E7681" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12">  14.4%</tspan></text></g>
-<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.52s" dur=".5s" fill="freeze"/><circle cx="42" cy="300" r="6" fill="#663399"/><text x="56" y="304" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#E6E9ED">CSS<tspan fill="#6E7681" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12">  4.5%</tspan></text></g>
-<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.60s" dur=".5s" fill="freeze"/><circle cx="324" cy="300" r="6" fill="#fcb32c"/><text x="338" y="304" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#E6E9ED">MDX<tspan fill="#6E7681" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12">  2.2%</tspan></text></g>
-<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.68s" dur=".5s" fill="freeze"/><circle cx="606" cy="300" r="6" fill="#c6538c"/><text x="620" y="304" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#E6E9ED">SCSS<tspan fill="#6E7681" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12">  1.0%</tspan></text></g>
-<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.76s" dur=".5s" fill="freeze"/><circle cx="888" cy="300" r="6" fill="#4B5260"/><text x="902" y="304" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#E6E9ED">Other<tspan fill="#6E7681" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12">  1.0%</tspan></text></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="382" viewBox="0 0 1200 382"><defs>
+<linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".46" stop-color="#D8DCE2"/><stop offset=".54" stop-color="#8A929C"/><stop offset="1" stop-color="#F2F4F6"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF4C7"/><stop offset=".5" stop-color="#E3B341"/><stop offset=".55" stop-color="#A87A12"/><stop offset="1" stop-color="#F5D77A"/></linearGradient>
+<linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#161A21"/><stop offset="1" stop-color="#090B0F"/></linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E0242F" stop-opacity="0"/><stop offset=".5" stop-color="#FF3B47"/><stop offset="1" stop-color="#E0242F" stop-opacity="0"/></linearGradient>
+<linearGradient id="goldedge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E3B341" stop-opacity="0"/><stop offset=".5" stop-color="#E3B341"/><stop offset="1" stop-color="#E3B341" stop-opacity="0"/></linearGradient>
+<linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#fff" opacity=".045"/></pattern>
+</defs><rect width="1200" height="382" fill="#0D1117"/><rect width="1200" height="382" fill="url(#dots)"/><rect x="24" y="8" width="1152" height="350" rx="18" fill="url(#panel)" stroke="#2A2F38"/><rect x="24" y="8" width="1152" height="350" rx="18" fill="none" stroke="#FF3B47" stroke-width="1.6" stroke-dasharray="200 3004"><animate attributeName="stroke-dashoffset" from="0" to="-3204" dur="9s" repeatCount="indefinite"/></rect><text x="56" y="52" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="14" font-weight="700" letter-spacing="3" fill="#FF3B47">// TELEMETRY.LIVE</text><circle cx="1144" cy="47" r="6" fill="#FF3B47"><animate attributeName="opacity" values="1;.2;1" dur="1.6s" repeatCount="indefinite"/></circle><text x="1128" y="52" text-anchor="end" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="13" fill="#9AA3AE">auto-synced 2026-12-06 02:12 UTC</text><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.15s" dur=".6s" fill="freeze"/>
+<animateTransform attributeName="transform" type="translate" from="0 14" to="0 0" begin="0.15s" dur=".6s" fill="freeze"/>
+<rect x="56" y="76" width="208" height="132" rx="12" fill="#0B0D11" stroke="#2A2F38"/>
+<rect x="76" y="76" width="168" height="3" fill="url(#edge)"/>
+<text x="76" y="108" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" font-weight="700" letter-spacing="2" fill="#9AA3AE">STARS EARNED</text>
+<text x="76" y="164" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="48" font-weight="900" fill="url(#silver)">284</text>
+<text x="76" y="190" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" fill="#C3CAD3">across public repos</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.27s" dur=".6s" fill="freeze"/>
+<animateTransform attributeName="transform" type="translate" from="0 14" to="0 0" begin="0.27s" dur=".6s" fill="freeze"/>
+<rect x="276" y="76" width="208" height="132" rx="12" fill="#0B0D11" stroke="#2A2F38"/>
+<rect x="296" y="76" width="168" height="3" fill="url(#edge)"/>
+<text x="296" y="108" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" font-weight="700" letter-spacing="2" fill="#9AA3AE">FORKS</text>
+<text x="296" y="164" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="48" font-weight="900" fill="url(#silver)">70</text>
+<text x="296" y="190" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" fill="#C3CAD3">community copies</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.39s" dur=".6s" fill="freeze"/>
+<animateTransform attributeName="transform" type="translate" from="0 14" to="0 0" begin="0.39s" dur=".6s" fill="freeze"/>
+<rect x="496" y="76" width="208" height="132" rx="12" fill="#0B0D11" stroke="#2A2F38"/>
+<rect x="516" y="76" width="168" height="3" fill="url(#edge)"/>
+<text x="516" y="108" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" font-weight="700" letter-spacing="2" fill="#9AA3AE">PUBLIC REPOS</text>
+<text x="516" y="164" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="48" font-weight="900" fill="url(#silver)">76</text>
+<text x="516" y="190" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" fill="#C3CAD3">tools · labs · guides</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.51s" dur=".6s" fill="freeze"/>
+<animateTransform attributeName="transform" type="translate" from="0 14" to="0 0" begin="0.51s" dur=".6s" fill="freeze"/>
+<rect x="716" y="76" width="208" height="132" rx="12" fill="#0B0D11" stroke="#2A2F38"/>
+<rect x="736" y="76" width="168" height="3" fill="url(#edge)"/>
+<text x="736" y="108" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" font-weight="700" letter-spacing="2" fill="#9AA3AE">CONTRIBUTIONS</text>
+<text x="736" y="164" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="48" font-weight="900" fill="url(#silver)">1,169</text>
+<text x="736" y="190" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" fill="#C3CAD3">last 12 months</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.63s" dur=".6s" fill="freeze"/>
+<animateTransform attributeName="transform" type="translate" from="0 14" to="0 0" begin="0.63s" dur=".6s" fill="freeze"/>
+<rect x="936" y="76" width="208" height="132" rx="12" fill="#0B0D11" stroke="#2A2F38"/>
+<rect x="956" y="76" width="168" height="3" fill="url(#edge)"/>
+<text x="956" y="108" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" font-weight="700" letter-spacing="2" fill="#9AA3AE">FOLLOWERS</text>
+<text x="956" y="164" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="48" font-weight="900" fill="url(#silver)">62</text>
+<text x="956" y="190" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" fill="#C3CAD3">on GitHub</text></g><text x="56" y="240" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" font-weight="700" letter-spacing="2" fill="#9AA3AE">TOP LANGUAGES · BY REPO COUNT</text><clipPath id="barclip"><rect x="56" y="254" width="1088" height="14" rx="7"/></clipPath><rect x="56" y="254" width="1088" height="14" rx="7" fill="#1A1E25"/><g clip-path="url(#barclip)"><rect x="56.0" y="254" width="0" height="14" fill="#3572A5"><animate attributeName="width" from="0" to="581.4" begin="0.80s" dur=".8s" fill="freeze"/></rect><rect x="638.9" y="254" width="0" height="14" fill="#F1E05A"><animate attributeName="width" from="0" to="153.9" begin="0.92s" dur=".8s" fill="freeze"/></rect><rect x="794.3" y="254" width="0" height="14" fill="#E34C26"><animate attributeName="width" from="0" to="115.1" begin="1.04s" dur=".8s" fill="freeze"/></rect><rect x="910.9" y="254" width="0" height="14" fill="#3178C6"><animate attributeName="width" from="0" to="115.1" begin="1.16s" dur=".8s" fill="freeze"/></rect><rect x="1027.4" y="254" width="0" height="14" fill="#89E051"><animate attributeName="width" from="0" to="56.8" begin="1.28s" dur=".8s" fill="freeze"/></rect><rect x="1085.7" y="254" width="0" height="14" fill="#F34B7D"><animate attributeName="width" from="0" to="17.9" begin="1.40s" dur=".8s" fill="freeze"/></rect><rect x="1105.1" y="254" width="0" height="14" fill="#563D7C"><animate attributeName="width" from="0" to="17.9" begin="1.52s" dur=".8s" fill="freeze"/></rect><rect x="1124.6" y="254" width="0" height="14" fill="#4B5260"><animate attributeName="width" from="0" to="17.9" begin="1.64s" dur=".8s" fill="freeze"/></rect></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.20s" dur=".5s" fill="freeze"/><circle cx="63" cy="297" r="7" fill="#3572A5"/><text x="78" y="302" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="16" fill="#EEF1F4">Python<tspan fill="#9AA3AE" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="13">  53.6%</tspan></text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.28s" dur=".5s" fill="freeze"/><circle cx="335" cy="297" r="7" fill="#F1E05A"/><text x="350" y="302" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="16" fill="#EEF1F4">JavaScript<tspan fill="#9AA3AE" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="13">  14.3%</tspan></text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.36s" dur=".5s" fill="freeze"/><circle cx="607" cy="297" r="7" fill="#E34C26"/><text x="622" y="302" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="16" fill="#EEF1F4">HTML<tspan fill="#9AA3AE" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="13">  10.7%</tspan></text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.44s" dur=".5s" fill="freeze"/><circle cx="879" cy="297" r="7" fill="#3178C6"/><text x="894" y="302" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="16" fill="#EEF1F4">TypeScript<tspan fill="#9AA3AE" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="13">  10.7%</tspan></text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.52s" dur=".5s" fill="freeze"/><circle cx="63" cy="327" r="7" fill="#89E051"/><text x="78" y="332" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="16" fill="#EEF1F4">Shell<tspan fill="#9AA3AE" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="13">  5.4%</tspan></text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.60s" dur=".5s" fill="freeze"/><circle cx="335" cy="327" r="7" fill="#F34B7D"/><text x="350" y="332" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="16" fill="#EEF1F4">C++<tspan fill="#9AA3AE" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="13">  1.8%</tspan></text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.68s" dur=".5s" fill="freeze"/><circle cx="607" cy="327" r="7" fill="#563D7C"/><text x="622" y="332" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="16" fill="#EEF1F4">CSS<tspan fill="#9AA3AE" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="13">  1.8%</tspan></text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.76s" dur=".5s" fill="freeze"/><circle cx="879" cy="327" r="7" fill="#4B5260"/><text x="894" y="332" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="16" fill="#EEF1F4">Other<tspan fill="#9AA3AE" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="13">  1.8%</tspan></text></g></svg>

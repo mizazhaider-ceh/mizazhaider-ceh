@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "0 0 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/snake.yml"
+      - ".github/scripts/frame_snake.py"
 
 permissions:
   contents: write
@@ -11,17 +16,20 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
 
-      - uses: Platane/snk@v3
-        id: snake-gif
+      - uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: mizazhaider-ceh
+          github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
-            dist/ocean.gif?color_snake=orange&color_dots=#bfd6f6,#8dbdff,#64a1f4,#4b91f1,#3c7dd9
+            dist/snake-crimson.svg?palette=github-dark&color_snake=#FF3B47&color_dots=#161B22,#4A0E13,#7A1A20,#B3202A,#FF3B47
+
+      - name: Frame the snake on a dark canvas
+        run: python3 .github/scripts/frame_snake.py dist/snake-crimson.svg dist/snake-framed.svg
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:

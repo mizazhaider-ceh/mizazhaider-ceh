@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="104" viewBox="0 0 1200 104"><defs>
+<linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".46" stop-color="#D8DCE2"/><stop offset=".54" stop-color="#8A929C"/><stop offset="1" stop-color="#F2F4F6"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF4C7"/><stop offset=".5" stop-color="#E3B341"/><stop offset=".55" stop-color="#A87A12"/><stop offset="1" stop-color="#F5D77A"/></linearGradient>
+<linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#161A21"/><stop offset="1" stop-color="#090B0F"/></linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E0242F" stop-opacity="0"/><stop offset=".5" stop-color="#FF3B47"/><stop offset="1" stop-color="#E0242F" stop-opacity="0"/></linearGradient>
+<linearGradient id="goldedge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E3B341" stop-opacity="0"/><stop offset=".5" stop-color="#E3B341"/><stop offset="1" stop-color="#E3B341" stop-opacity="0"/></linearGradient>
+<linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#fff" opacity=".045"/></pattern></defs><rect width="1200" height="104" fill="#0D1117"/><rect width="1200" height="104" fill="url(#dots)"/>
+<text x="24" y="58" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="32" font-weight="700" fill="#FF3B47">▸</text>
+<text x="84" y="58" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="32" font-weight="800" letter-spacing="5" fill="url(#silver)">FLAGSHIP BUILDS<animate attributeName="opacity" values="1;1;.35;1;1;.6;1" keyTimes="0;.86;.87;.88;.93;.94;1" dur="7s" repeatCount="indefinite"/></text>
+<text x="86" y="86" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="14" fill="#9AA3AE">$ ls ~/projects --sort=impact | head -6<tspan fill="#FF3B47">█<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></tspan></text>
+<line x1="499" y1="47" x2="1176" y2="47" stroke="#2A2F38" stroke-width="1.5"/>
+<rect x="499" y="46" width="140" height="3" rx="1.5" fill="url(#edge)"><animate attributeName="x" values="499;1036;499" dur="6s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/></rect>
+<path d="M1176 39v16M1170 39v16" stroke="#E0242F" stroke-width="2"/></svg>
