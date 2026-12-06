@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="352" viewBox="0 0 1200 352"><defs>
+  <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFFFFF"/><stop offset=".46" stop-color="#D3D8DF"/>
+    <stop offset=".54" stop-color="#7F8893"/><stop offset="1" stop-color="#EEF1F4"/>
+  </linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#12151B"/><stop offset="1" stop-color="#07080B"/>
+  </linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#E0242F" stop-opacity="0"/><stop offset=".5" stop-color="#FF3B47"/>
+    <stop offset="1" stop-color="#E0242F" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".09"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient></defs>
+<rect x="1" y="1" width="1198" height="350" rx="18" fill="url(#panel)" stroke="#2A2F38"/>
+<line x1="200" y1="30" x2="200" y2="322" stroke="#2A2F38"/>
+<text x="34" y="64" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" font-weight="700" letter-spacing="2" fill="#FF3B47">OFFENSIVE</text><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.15s" dur=".45s" fill="freeze"/>
+<rect x="220" y="40" width="114" height="36" rx="9" fill="#0E1116" stroke="#2A2F38"/>
+<rect x="220" y="40" width="114" height="18" rx="9" fill="#fff" opacity=".035"/>
+<circle cx="234" cy="58" r="3" fill="#FF3B47"/>
+<text x="244" y="63" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#E6E9ED">Burp Suite</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.20s" dur=".45s" fill="freeze"/>
+<rect x="344" y="40" width="114" height="36" rx="9" fill="#0E1116" stroke="#2A2F38"/>
+<rect x="344" y="40" width="114" height="18" rx="9" fill="#fff" opacity=".035"/>
+<circle cx="358" cy="58" r="3" fill="#FF3B47"/>
+<text x="368" y="63" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#E6E9ED">Metasploit</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.24s" dur=".45s" fill="freeze"/>
+<rect x="468" y="40" width="64" height="36" rx="9" fill="#0E1116" stroke="#2A2F38"/>
+<rect x="468" y="40" width="64" height="18" rx="9" fill="#fff" opacity=".035"/>
+<circle cx="482" cy="58" r="3" fill="#FF3B47"/>
+<text x="492" y="63" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#E6E9ED">Nmap</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.29s" dur=".45s" fill="freeze"/>
+<rect x="542" y="40" width="80" height="36" rx="9" fill="#0E1116" stroke="#2A2F38"/>
+<rect x="542" y="40" width="80" height="18" rx="9" fill="#fff" opacity=".035"/>
+<circle cx="556" cy="58" r="3" fill="#FF3B47"/>
+<text x="566" y="63" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#E6E9ED">SQLMap</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.33s" dur=".45s" fill="freeze"/>
+<rect x="632" y="40" width="72" height="36" rx="9" fill="#0E1116" stroke="#2A2F38"/>
+<rect x="632" y="40" width="72" height="18" rx="9" fill="#fff" opacity=".035"/>
+<circle cx="646" cy="58" r="3" fill="#FF3B47"/>
+<text x="656" y="63" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#E6E9ED">Hydra</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.38s" dur=".45s" fill="freeze"/>
+<rect x="714" y="40" width="80" height="36" rx="9" fill="#0E1116" stroke="#2A2F38"/>
+<rect x="714" y="40" width="80" height="18" rx="9" fill="#fff" opacity=".035"/>
+<circle cx="728" cy="58" r="3" fill="#FF3B47"/>
+<text x="738" y="63" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#E6E9ED">Nuclei</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.42s" dur=".45s" fill="freeze"/>
+<rect x="804" y="40" width="106" height="36" rx="9" fill="#0E1116" stroke="#2A2F38"/>
+<rect x="804" y="40" width="106" height="18" rx="9" fill="#fff" opacity=".035"/>
+<circle cx="818" cy="58" r="3" fill="#FF3B47"/>
+<text x="828" y="63" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#E6E9ED">OWASP ZAP</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.46s" dur=".45s" fill="freeze"/>
+<rect x="920" y="40" width="72" height="36" rx="9" fill="#0E1116" stroke="#2A2F38"/>
+<rect x="920" y="40" width="72" height="18" rx="9" fill="#fff" opacity=".035"/>
+<circle cx="934" cy="58" r="3" fill="#FF3B47"/>
+<text x="944" y="63" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#E6E9ED">Frida</text></g><text x="34" y="122" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" font-weight="700" letter-spacing="2" fill="#FF3B47">RECON · ANALYSIS</text><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.51s" dur=".45s" fill="freeze"/>
+<rect x="220" y="98" width="106" height="36" rx="9" fill="#0E1116" stroke="#2A2F38"/>
+<rect x="220" y="98" width="106" height="18" rx="9" fill="#fff" opacity=".035"/>
+<circle cx="234" cy="116" r="3" fill="#FF3B47"/>
+<text x="244" y="121" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#E6E9ED">Wireshark</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.55s" dur=".45s" fill="freeze"/>
+<rect x="336" y="98" width="80" height="36" rx="9" fill="#0E1116" stroke="#2A2F38"/>
+<rect x="336" y="98" width="80" height="18" rx="9" fill="#fff" opacity=".035"/>
+<circle cx="350" cy="116" r="3" fill="#FF3B47"/>
+<text x="360" y="121" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#E6E9ED">Shodan</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.60s" dur=".45s" fill="freeze"/>
+<rect x="426" y="98" width="80" height="36" rx="9" fill="#0E1116" stroke="#2A2F38"/>
+<rect x="426" y="98" width="80" height="18" rx="9" fill="#fff" opacity=".035"/>
+<circle cx="440" cy="116" r="3" fill="#FF3B47"/>
+<text x="450" y="121" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#E6E9ED">Nessus</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.65s" dur=".45s" fill="freeze"/>
+<rect x="516" y="98" width="148" height="36" rx="9" fill="#0E1116" stroke="#2A2F38"/>
+<rect x="516" y="98" width="148" height="18" rx="9" fill="#fff" opacity=".035"/>
+<circle cx="530" cy="116" r="3" fill="#FF3B47"/>
+<text x="540" y="121" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#E6E9ED">Google Dorking</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.69s" dur=".45s" fill="freeze"/>
+<rect x="674" y="98" width="97" height="36" rx="9" fill="#0E1116" stroke="#2A2F38"/>
+<rect x="674" y="98" width="97" height="18" rx="9" fill="#fff" opacity=".035"/>
+<circle cx="688" cy="116" r="3" fill="#FF3B47"/>
+<text x="698" y="121" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#E6E9ED">DNS enum</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.73s" dur=".45s" fill="freeze"/>
+<rect x="781" y="98" width="148" height="36" rx="9" fill="#0E1116" stroke="#2A2F38"/>
+<rect x="781" y="98" width="148" height="18" rx="9" fill="#fff" opacity=".035"/>
+<circle cx="795" cy="116" r="3" fill="#FF3B47"/>
+<text x="805" y="121" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#E6E9ED">Subdomain enum</text></g><text x="34" y="180" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" font-weight="700" letter-spacing="2" fill="#FF3B47">LANGUAGES</text><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.78s" dur=".45s" fill="freeze"/>
+<rect x="220" y="156" width="80" height="36" rx="9" fill="#0E1116" stroke="#2A2F38"/>
+<rect x="220" y="156" width="80" height="18" rx="9" fill="#fff" opacity=".035"/>
+<circle cx="234" cy="174" r="3" fill="#FF3B47"/>
+<text x="244" y="179" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#E6E9ED">Python</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.82s" dur=".45s" fill="freeze"/>
+<rect x="310" y="156" width="64" height="36" rx="9" fill="#0E1116" stroke="#2A2F38"/>
+<rect x="310" y="156" width="64" height="18" rx="9" fill="#fff" opacity=".035"/>
+<circle cx="324" cy="174" r="3" fill="#FF3B47"/>
+<text x="334" y="179" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#E6E9ED">Bash</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.87s" dur=".45s" fill="freeze"/>
+<rect x="384" y="156" width="114" height="36" rx="9" fill="#0E1116" stroke="#2A2F38"/>
+<rect x="384" y="156" width="114" height="18" rx="9" fill="#fff" opacity=".035"/>
+<circle cx="398" cy="174" r="3" fill="#FF3B47"/>
+<text x="408" y="179" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#E6E9ED">PowerShell</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.92s" dur=".45s" fill="freeze"/>
+<rect x="508" y="156" width="114" height="36" rx="9" fill="#0E1116" stroke="#2A2F38"/>
+<rect x="508" y="156" width="114" height="18" rx="9" fill="#fff" opacity=".035"/>
+<circle cx="522" cy="174" r="3" fill="#FF3B47"/>
+<text x="532" y="179" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#E6E9ED">JavaScript</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.96s" dur=".45s" fill="freeze"/>
+<rect x="632" y="156" width="114" height="36" rx="9" fill="#0E1116" stroke="#2A2F38"/>
+<rect x="632" y="156" width="114" height="18" rx="9" fill="#fff" opacity=".035"/>
+<circle cx="646" cy="174" r="3" fill="#FF3B47"/>
+<text x="656" y="179" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#E6E9ED">TypeScript</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.00s" dur=".45s" fill="freeze"/>
+<rect x="756" y="156" width="38" height="36" rx="9" fill="#0E1116" stroke="#2A2F38"/>
+<rect x="756" y="156" width="38" height="18" rx="9" fill="#fff" opacity=".035"/>
+<circle cx="770" cy="174" r="3" fill="#FF3B47"/>
+<text x="780" y="179" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#E6E9ED">C</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.05s" dur=".45s" fill="freeze"/>
+<rect x="804" y="156" width="55" height="36" rx="9" fill="#0E1116" stroke="#2A2F38"/>
+<rect x="804" y="156" width="55" height="18" rx="9" fill="#fff" opacity=".035"/>
+<circle cx="818" cy="174" r="3" fill="#FF3B47"/>
+<text x="828" y="179" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#E6E9ED">C++</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.09s" dur=".45s" fill="freeze"/>
+<rect x="870" y="156" width="55" height="36" rx="9" fill="#0E1116" stroke="#2A2F38"/>
+<rect x="870" y="156" width="55" height="18" rx="9" fill="#fff" opacity=".035"/>
+<circle cx="884" cy="174" r="3" fill="#FF3B47"/>
+<text x="894" y="179" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#E6E9ED">SQL</text></g><text x="34" y="238" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" font-weight="700" letter-spacing="2" fill="#FF3B47">AI · LLM</text><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.14s" dur=".45s" fill="freeze"/>
+<rect x="220" y="214" width="80" height="36" rx="9" fill="#0E1116" stroke="#2A2F38"/>
+<rect x="220" y="214" width="80" height="18" rx="9" fill="#fff" opacity=".035"/>
+<circle cx="234" cy="232" r="3" fill="#FF3B47"/>
+<text x="244" y="237" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#E6E9ED">Gemini</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.18s" dur=".45s" fill="freeze"/>
+<rect x="310" y="214" width="106" height="36" rx="9" fill="#0E1116" stroke="#2A2F38"/>
+<rect x="310" y="214" width="106" height="18" rx="9" fill="#fff" opacity=".035"/>
+<circle cx="324" cy="232" r="3" fill="#FF3B47"/>
+<text x="334" y="237" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#E6E9ED">Llama 3.3</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.23s" dur=".45s" fill="freeze"/>
+<rect x="426" y="214" width="80" height="36" rx="9" fill="#0E1116" stroke="#2A2F38"/>
+<rect x="426" y="214" width="80" height="18" rx="9" fill="#fff" opacity=".035"/>
+<circle cx="440" cy="232" r="3" fill="#FF3B47"/>
+<text x="450" y="237" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#E6E9ED">Claude</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.27s" dur=".45s" fill="freeze"/>
+<rect x="516" y="214" width="80" height="36" rx="9" fill="#0E1116" stroke="#2A2F38"/>
+<rect x="516" y="214" width="80" height="18" rx="9" fill="#fff" opacity=".035"/>
+<circle cx="530" cy="232" r="3" fill="#FF3B47"/>
+<text x="540" y="237" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#E6E9ED">OpenAI</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.32s" dur=".45s" fill="freeze"/>
+<rect x="607" y="214" width="97" height="36" rx="9" fill="#0E1116" stroke="#2A2F38"/>
+<rect x="607" y="214" width="97" height="18" rx="9" fill="#fff" opacity=".035"/>
+<circle cx="621" cy="232" r="3" fill="#FF3B47"/>
+<text x="631" y="237" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#E6E9ED">Cerebras</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.36s" dur=".45s" fill="freeze"/>
+<rect x="714" y="214" width="148" height="36" rx="9" fill="#0E1116" stroke="#2A2F38"/>
+<rect x="714" y="214" width="148" height="18" rx="9" fill="#fff" opacity=".035"/>
+<circle cx="728" cy="232" r="3" fill="#FF3B47"/>
+<text x="738" y="237" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#E6E9ED">RAG · pgvector</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.41s" dur=".45s" fill="freeze"/>
+<rect x="872" y="214" width="156" height="36" rx="9" fill="#0E1116" stroke="#2A2F38"/>
+<rect x="872" y="214" width="156" height="18" rx="9" fill="#fff" opacity=".035"/>
+<circle cx="886" cy="232" r="3" fill="#FF3B47"/>
+<text x="896" y="237" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#E6E9ED">LLM red teaming</text></g><text x="34" y="296" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" font-weight="700" letter-spacing="2" fill="#FF3B47">PLATFORM</text><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.45s" dur=".45s" fill="freeze"/>
+<rect x="220" y="272" width="114" height="36" rx="9" fill="#0E1116" stroke="#2A2F38"/>
+<rect x="220" y="272" width="114" height="18" rx="9" fill="#fff" opacity=".035"/>
+<circle cx="234" cy="290" r="3" fill="#FF3B47"/>
+<text x="244" y="295" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#E6E9ED">Kali Linux</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.50s" dur=".45s" fill="freeze"/>
+<rect x="344" y="272" width="106" height="36" rx="9" fill="#0E1116" stroke="#2A2F38"/>
+<rect x="344" y="272" width="106" height="18" rx="9" fill="#fff" opacity=".035"/>
+<circle cx="358" cy="290" r="3" fill="#FF3B47"/>
+<text x="368" y="295" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#E6E9ED">Parrot OS</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.54s" dur=".45s" fill="freeze"/>
+<rect x="460" y="272" width="80" height="36" rx="9" fill="#0E1116" stroke="#2A2F38"/>
+<rect x="460" y="272" width="80" height="18" rx="9" fill="#fff" opacity=".035"/>
+<circle cx="474" cy="290" r="3" fill="#FF3B47"/>
+<text x="484" y="295" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#E6E9ED">Docker</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.59s" dur=".45s" fill="freeze"/>
+<rect x="550" y="272" width="89" height="36" rx="9" fill="#0E1116" stroke="#2A2F38"/>
+<rect x="550" y="272" width="89" height="18" rx="9" fill="#fff" opacity=".035"/>
+<circle cx="564" cy="290" r="3" fill="#FF3B47"/>
+<text x="574" y="295" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#E6E9ED">FastAPI</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.63s" dur=".45s" fill="freeze"/>
+<rect x="649" y="272" width="89" height="36" rx="9" fill="#0E1116" stroke="#2A2F38"/>
+<rect x="649" y="272" width="89" height="18" rx="9" fill="#fff" opacity=".035"/>
+<circle cx="663" cy="290" r="3" fill="#FF3B47"/>
+<text x="673" y="295" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#E6E9ED">Next.js</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.68s" dur=".45s" fill="freeze"/>
+<rect x="748" y="272" width="72" height="36" rx="9" fill="#0E1116" stroke="#2A2F38"/>
+<rect x="748" y="272" width="72" height="18" rx="9" fill="#fff" opacity=".035"/>
+<circle cx="762" cy="290" r="3" fill="#FF3B47"/>
+<text x="772" y="295" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#E6E9ED">React</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.72s" dur=".45s" fill="freeze"/>
+<rect x="830" y="272" width="55" height="36" rx="9" fill="#0E1116" stroke="#2A2F38"/>
+<rect x="830" y="272" width="55" height="18" rx="9" fill="#fff" opacity=".035"/>
+<circle cx="844" cy="290" r="3" fill="#FF3B47"/>
+<text x="854" y="295" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#E6E9ED">Git</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.77s" dur=".45s" fill="freeze"/>
+<rect x="895" y="272" width="114" height="36" rx="9" fill="#0E1116" stroke="#2A2F38"/>
+<rect x="895" y="272" width="114" height="18" rx="9" fill="#fff" opacity=".035"/>
+<circle cx="909" cy="290" r="3" fill="#FF3B47"/>
+<text x="919" y="295" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#E6E9ED">VirtualBox</text></g>
+<rect x="0" y="1" width="160" height="350" fill="url(#sheen)"><animate attributeName="x" values="-200;1200" dur="6s" repeatCount="indefinite"/></rect>
+<rect x="1" y="1" width="1198" height="350" rx="18" fill="none" stroke="#FF3B47" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="240 3096"><animate attributeName="stroke-dashoffset" from="0" to="-3336" dur="12s" begin="0s" repeatCount="indefinite"/></rect></svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="300" viewBox="0 0 1200 300"><defs>
+  <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFFFFF"/><stop offset=".46" stop-color="#D3D8DF"/>
+    <stop offset=".54" stop-color="#7F8893"/><stop offset="1" stop-color="#EEF1F4"/>
+  </linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#12151B"/><stop offset="1" stop-color="#07080B"/>
+  </linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#E0242F" stop-opacity="0"/><stop offset=".5" stop-color="#FF3B47"/>
+    <stop offset="1" stop-color="#E0242F" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".09"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient></defs><g opacity="0">
+<animate attributeName="opacity" from="0" to="1" begin="0.20s" dur=".6s" fill="freeze"/>
+<animateTransform attributeName="transform" type="translate" from="0 18" to="0 0" begin="0.20s" dur=".6s" fill="freeze"/>
+<rect x="12" y="6" width="282" height="288" rx="14" fill="url(#panel)" stroke="#2A2F38"/>
+<rect x="12" y="6" width="282" height="3" rx="1.5" fill="url(#edge)"/>
+<rect x="32" y="30" width="52" height="52" rx="12" fill="#1A0B0D" stroke="#E0242F" stroke-opacity=".5"/>
+<g transform="translate(41 39) scale(1.4)" fill="none" stroke="#FF3B47" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4a4 4 0 0 0-4 4 4 4 0 0 0-2 7.5A4 4 0 0 0 12 20V4zm0 0a4 4 0 0 1 4 4 4 4 0 0 1 2 7.5A4 4 0 0 1 12 20M9 9h1M14 9h1M9 14h1M14 14h1" /></g>
+<text x="34" y="118" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="18" font-weight="800" letter-spacing="2" fill="url(#silver)">AI / LLM SECURITY</text>
+<text x="34" y="150" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14.5" fill="#AEB6C0">Prompt injection, jailbreaks and</text><text x="34" y="172" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14.5" fill="#AEB6C0">model abuse — attacking the AI</text><text x="34" y="194" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14.5" fill="#AEB6C0">stack before adversaries do.</text>
+<circle cx="40" cy="266" r="5" fill="#2EA043"><animate attributeName="r" values="4;6;4" dur="1.8s" begin="0.0s" repeatCount="indefinite"/></circle>
+<circle cx="40" cy="266" r="5" fill="none" stroke="#2EA043"><animate attributeName="r" values="5;14" dur="1.8s" begin="0.0s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="1.8s" begin="0.0s" repeatCount="indefinite"/></circle>
+<text x="54" y="271" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12" letter-spacing="2" fill="#2EA043">ACTIVE</text>
+<rect x="12" y="6" width="282" height="288" rx="14" fill="none" stroke="#FF3B47" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="110 1140"><animate attributeName="stroke-dashoffset" from="0" to="-1250" dur="7s" begin="0.0s" repeatCount="indefinite"/></rect>
+</g><g opacity="0">
+<animate attributeName="opacity" from="0" to="1" begin="0.38s" dur=".6s" fill="freeze"/>
+<animateTransform attributeName="transform" type="translate" from="0 18" to="0 0" begin="0.38s" dur=".6s" fill="freeze"/>
+<rect x="310" y="6" width="282" height="288" rx="14" fill="url(#panel)" stroke="#2A2F38"/>
+<rect x="310" y="6" width="282" height="3" rx="1.5" fill="url(#edge)"/>
+<rect x="330" y="30" width="52" height="52" rx="12" fill="#1A0B0D" stroke="#E0242F" stroke-opacity=".5"/>
+<g transform="translate(339 39) scale(1.4)" fill="none" stroke="#FF3B47" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><path d="M12 1v5M12 18v5M1 12h5M18 12h5"/></g>
+<text x="332" y="118" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="18" font-weight="800" letter-spacing="2" fill="url(#silver)">OFFENSIVE AI</text>
+<text x="332" y="150" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14.5" fill="#AEB6C0">AI-driven recon and attack</text><text x="332" y="172" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14.5" fill="#AEB6C0">tooling: X-Recon, Icarus-X,</text><text x="332" y="194" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14.5" fill="#AEB6C0">AgentArsenal.</text>
+<circle cx="338" cy="266" r="5" fill="#2EA043"><animate attributeName="r" values="4;6;4" dur="1.8s" begin="0.4s" repeatCount="indefinite"/></circle>
+<circle cx="338" cy="266" r="5" fill="none" stroke="#2EA043"><animate attributeName="r" values="5;14" dur="1.8s" begin="0.4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="1.8s" begin="0.4s" repeatCount="indefinite"/></circle>
+<text x="352" y="271" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12" letter-spacing="2" fill="#2EA043">ACTIVE</text>
+<rect x="310" y="6" width="282" height="288" rx="14" fill="none" stroke="#FF3B47" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="110 1140"><animate attributeName="stroke-dashoffset" from="0" to="-1250" dur="7s" begin="1.7s" repeatCount="indefinite"/></rect>
+</g><g opacity="0">
+<animate attributeName="opacity" from="0" to="1" begin="0.56s" dur=".6s" fill="freeze"/>
+<animateTransform attributeName="transform" type="translate" from="0 18" to="0 0" begin="0.56s" dur=".6s" fill="freeze"/>
+<rect x="608" y="6" width="282" height="288" rx="14" fill="url(#panel)" stroke="#2A2F38"/>
+<rect x="608" y="6" width="282" height="3" rx="1.5" fill="url(#edge)"/>
+<rect x="628" y="30" width="52" height="52" rx="12" fill="#1A0B0D" stroke="#E0242F" stroke-opacity=".5"/>
+<g transform="translate(637 39) scale(1.4)" fill="none" stroke="#FF3B47" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="10" height="13" rx="5"/><path d="M12 7v13M3 11h4M17 11h4M3 17h4M17 17h4M8 4l2 3M16 4l-2 3"/></g>
+<text x="630" y="118" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="18" font-weight="800" letter-spacing="2" fill="url(#silver)">BUG BOUNTY</text>
+<text x="630" y="150" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14.5" fill="#AEB6C0">Web and API hunting on YesWeHack.</text><text x="630" y="172" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14.5" fill="#AEB6C0">Recon automation feeds manual</text><text x="630" y="194" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14.5" fill="#AEB6C0">exploitation.</text>
+<circle cx="636" cy="266" r="5" fill="#2EA043"><animate attributeName="r" values="4;6;4" dur="1.8s" begin="0.8s" repeatCount="indefinite"/></circle>
+<circle cx="636" cy="266" r="5" fill="none" stroke="#2EA043"><animate attributeName="r" values="5;14" dur="1.8s" begin="0.8s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="1.8s" begin="0.8s" repeatCount="indefinite"/></circle>
+<text x="650" y="271" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12" letter-spacing="2" fill="#2EA043">ACTIVE</text>
+<rect x="608" y="6" width="282" height="288" rx="14" fill="none" stroke="#FF3B47" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="110 1140"><animate attributeName="stroke-dashoffset" from="0" to="-1250" dur="7s" begin="3.4s" repeatCount="indefinite"/></rect>
+</g><g opacity="0">
+<animate attributeName="opacity" from="0" to="1" begin="0.74s" dur=".6s" fill="freeze"/>
+<animateTransform attributeName="transform" type="translate" from="0 18" to="0 0" begin="0.74s" dur=".6s" fill="freeze"/>
+<rect x="906" y="6" width="282" height="288" rx="14" fill="url(#panel)" stroke="#2A2F38"/>
+<rect x="906" y="6" width="282" height="3" rx="1.5" fill="url(#edge)"/>
+<rect x="926" y="30" width="52" height="52" rx="12" fill="#1A0B0D" stroke="#E0242F" stroke-opacity=".5"/>
+<g transform="translate(935 39) scale(1.4)" fill="none" stroke="#FF3B47" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3.5 9 8 11 4.5-2 8-6 8-11V5z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></g>
+<text x="928" y="118" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="18" font-weight="800" letter-spacing="2" fill="url(#silver)">THE PENTRIX</text>
+<text x="928" y="150" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14.5" fill="#AEB6C0">Free labs, roadmaps and</text><text x="928" y="172" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14.5" fill="#AEB6C0">zero-dependency tools for learners</text><text x="928" y="194" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="14.5" fill="#AEB6C0">worldwide.</text>
+<circle cx="934" cy="266" r="5" fill="#2EA043"><animate attributeName="r" values="4;6;4" dur="1.8s" begin="1.2000000000000002s" repeatCount="indefinite"/></circle>
+<circle cx="934" cy="266" r="5" fill="none" stroke="#2EA043"><animate attributeName="r" values="5;14" dur="1.8s" begin="1.2000000000000002s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="1.8s" begin="1.2000000000000002s" repeatCount="indefinite"/></circle>
+<text x="948" y="271" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12" letter-spacing="2" fill="#2EA043">ACTIVE</text>
+<rect x="906" y="6" width="282" height="288" rx="14" fill="none" stroke="#FF3B47" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="110 1140"><animate attributeName="stroke-dashoffset" from="0" to="-1250" dur="7s" begin="5.1s" repeatCount="indefinite"/></rect>
+</g></svg>
