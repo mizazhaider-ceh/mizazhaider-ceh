@@ -1,124 +1,134 @@
-<img width="100%" src="./light.svg?v=3" alt="Muhammad Izaz Haider - profile.sh --live" />
-
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FFCC&center=true&vCenter=true&width=650&lines=Penetration+Tester+%F0%9F%94%93;Web+%E2%80%A2+Network+%E2%80%A2+System+%F0%9F%8C%90;AI+%C3%97+Offensive+Security+%F0%9F%A4%96;Founder+%40+The+PenTrix+%E2%9A%A1;BSc+Cybersecurity+%40+Howest+%F0%9F%8E%93)](https://git.io/typing-svg)
+<img src="./assets/logo.png" alt="MIH X01 Logo" width="260" />
 
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mizazhaider-ceh)
-[![Projects](https://img.shields.io/badge/Projects-0A66C2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mizazhaider-ceh?tab=repositories)
-[![Stats](https://img.shields.io/badge/Stats-7B2FF7?style=for-the-badge&logo=githubactions&logoColor=white)](#-stats)
-[![Connect](https://img.shields.io/badge/Connect-00CC99?style=for-the-badge&logo=signal&logoColor=white)](#-connect-with-me)
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=mizazhaider-ceh&label=Profile%20views&color=00ffcc&style=flat" alt="profile views" />
-<img src="https://img.shields.io/github/followers/mizazhaider-ceh?label=Followers&style=flat&color=00ffcc" alt="followers" />
-
-</div>
-
----
-
-## 👾 About Me
-
-**I break things for a living.** Mostly web apps. Occasionally my own sleep schedule. 🌙
-
-Currently: bug bounty hunter, AI security researcher, and full-time *"why does this parameter behave weird"* investigator. 🔍
-
-### ⚡ What I do when I'm not sleeping
-
-🐛 **Bug Bounty @ YesWeHack** — I find vulnerabilities in production systems and report them responsibly. My 3AM discoveries, now with official recognition. 🏆
-
-🔴 **Penetration Testing** — Started with networks. Broke some things. Moved to systems. Broke more things. Then discovered web apps and never fully recovered. 🕸️
-- 🌐 **Web** → OWASP Top 10, Burp Suite, manual testing, finding what scanners miss
-- 🖥️ **System** → privilege escalation, misconfigurations, post-exploitation basics
-- 🔌 **Network** → reconnaissance, enumeration, service fingerprinting, *nmap goes brrr* 📡
-
-🛡️ **Defence arc: loading…** — I started with the attacker part. Now going deep on the defensive side too, because the best defenders think like attackers first. ⚔️
-
-🤖 **AI × Offensive Security** — What happens when you point AI at security problems? Interesting things. What happens when someone attacks the AI itself? *Even more interesting.* I research both. Send help. 🆘
-
-📖 **The PenTrix** — my initiative. Tutorials, tools, write-ups and roadmaps for the next generation of security researchers, worldwide. 🌍
-
-### 🎓 Surprisingly also a student
-
-📍 **BSc Cybersecurity @ Howest** 🇧🇪 — **60/60 ECTS in the very first attempt.** No retakes. 5 of my top scores landed in the 2nd semester: 18/20 in Programming, Computer Architecture & OS and Web Backend · 17/20 in Web Pentesting, Capture the Flag, Linux for Ethical Hackers and Networks. Vibes + hard work. 💪 *Alhamdulilah* ✨
-
-> *Somewhere between "junior researcher" and "person who knows too much about how your login page works."* 👀
-
-### 🤝 Open to
-
-- 🐛 Bug bounty collabs
-- 🤖 AI × security research
-- 🔴 Offensive security internships & junior roles
-- 🛡️ Defensive security projects (new arc!)
-- 📩 **mizazhaiderceh@gmail.com**
-
----
-
-## 🛠️ Tech Arsenal
-
-<div align="center">
-<img src="https://skillicons.dev/icons?i=py,c,linux,bash,git,github,vscode,windows,kali&theme=dark" />
 <br/><br/>
-<img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
-<img src="https://img.shields.io/badge/Digital_Forensics-00ffcc?style=for-the-badge&logo=shield&logoColor=black" />
-<img src="https://img.shields.io/badge/Reverse_Engineering-ff5555?style=for-the-badge&logo=bugcrowd&logoColor=white" />
+
+# Muhammad Izaz Haider
+
+### 🛡️ Cybersecurity · Offensive AI · Security Research · Exploitation
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1000&color=00D4FF&center=true&vCenter=true&width=700&lines=Red+Teamer+%7C+Bug+Bounty+Hunter;CEH+Certified+%7C+Offensive+Security;AI-Powered+Exploitation+%7C+PenTrix+Founder;Turning+Vulnerabilities+into+Victories+%F0%9F%94%B4)](https://git.io/typing-svg)
+
 <br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
-<img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
+
+[![GitHub followers](https://img.shields.io/github/followers/mizazhaider-ceh?label=Followers&style=for-the-badge&color=00D4FF&labelColor=0D1117)](https://github.com/mizazhaider-ceh?tab=followers)
+[![GitHub stars](https://img.shields.io/github/stars/mizazhaider-ceh?label=Stars&style=for-the-badge&color=FF4444&labelColor=0D1117)](https://github.com/mizazhaider-ceh)
+[![Profile views](https://komarev.com/ghpvc/?username=mizazhaider-ceh&style=for-the-badge&color=00D4FF&label=PROFILE+VIEWS)](https://github.com/mizazhaider-ceh)
+
 </div>
 
 ---
 
-## ⚔️ Featured Projects
+## 🧠 About Me
 
-| | |
+```python
+class MIH_X01:
+    name        = "Muhammad Izaz Haider"
+    alias       = "MIH X01"
+    brand       = "PenTrix"
+    location    = "Belgium 🇧🇪 (Howest University — BSc Cybersecurity)"
+    cert        = ["CEH — Certified Ethical Hacker"]
+
+    focus = [
+        "Penetration Testing",
+        "Bug Bounty Hunting",
+        "Offensive AI & AI-Powered Tools",
+        "Red Teaming",
+        "OSINT & Reconnaissance",
+        "Exploit Development",
+    ]
+
+    philosophy  = "Hack to learn. Learn to protect."
+    currently   = "Building AI-powered offensive security tools @ PenTrix"
+
+    def contact(self):
+        return "Open to: bug bounty collabs, red team gigs, security research"
+```
+
+---
+
+## 🏆 Certifications & Education
+
+| 🎓 | Detail |
 |---|---|
-| **[Ai-Terminal-X](https://github.com/mizazhaider-ceh/Ai-Terminal-X)** 🔥<br/>AI-powered Linux terminal assistant — turns natural language into executable commands with safe-execution checks.<br/>![stars](https://img.shields.io/github/stars/mizazhaider-ceh/Ai-Terminal-X?style=flat-square&color=00ffcc) ![lang](https://img.shields.io/github/languages/top/mizazhaider-ceh/Ai-Terminal-X?style=flat-square&color=3776AB) | **[Intel-Scan](https://github.com/mizazhaider-ceh/Intel-Scan)**<br/>OSINT framework with a fast scriptable CLI and an intuitive web GUI for visual analysis and reporting.<br/>![stars](https://img.shields.io/github/stars/mizazhaider-ceh/Intel-Scan?style=flat-square&color=00ffcc) ![lang](https://img.shields.io/github/languages/top/mizazhaider-ceh/Intel-Scan?style=flat-square&color=3776AB) |
-| **[Ai-CMD-X](https://github.com/mizazhaider-ceh/Ai-CMD-X)**<br/>Turns plain English into real Windows commands — a smarter, beginner-friendly terminal.<br/>![stars](https://img.shields.io/github/stars/mizazhaider-ceh/Ai-CMD-X?style=flat-square&color=00ffcc) ![lang](https://img.shields.io/github/languages/top/mizazhaider-ceh/Ai-CMD-X?style=flat-square&color=3776AB) | **[active-automation](https://github.com/mizazhaider-ceh/active-automation)**<br/>Bash-powered Nmap automation for active recon — customizable scans from basic to advanced.<br/>![stars](https://img.shields.io/github/stars/mizazhaider-ceh/active-automation?style=flat-square&color=00ffcc) ![lang](https://img.shields.io/github/languages/top/mizazhaider-ceh/active-automation?style=flat-square&color=4EAA25) |
-| **[KeyGen-X](https://github.com/mizazhaider-ceh/KeyGen-X)**<br/>Lightweight C++ tool for secure key generation & validation — cross-platform, open-source.<br/>![stars](https://img.shields.io/github/stars/mizazhaider-ceh/KeyGen-X?style=flat-square&color=00ffcc) ![lang](https://img.shields.io/github/languages/top/mizazhaider-ceh/KeyGen-X?style=flat-square&color=00599C) | **[Pentest-Lab-Setup](https://github.com/mizazhaider-ceh/Pentest-Lab-Setup)**<br/>Full guide to building a pentest lab: VirtualBox, Parrot OS, Metasploitable 2 — from zero to hacking legally.<br/>![stars](https://img.shields.io/github/stars/mizazhaider-ceh/Pentest-Lab-Setup?style=flat-square&color=00ffcc) |
+| 🛡️ **CEH** | Certified Ethical Hacker — EC-Council |
+| 🎓 **BSc Cybersecurity** | Howest University of Applied Sciences, Belgium |
+| 🔬 **Focus** | Offensive Security · Red Teaming · AI Security |
 
 ---
 
-## 📊 Stats
+## 🔥 Featured Projects
+
+| Project | Stars | Description |
+|---|---|---|
+| [🔐 Security-Books](https://github.com/mizazhaider-ceh/Security-Books) | ⭐ 173 | 160+ curated cybersecurity books & resources |
+| [🤖 Ai-Terminal-X](https://github.com/mizazhaider-ceh/Ai-Terminal-X) | ⭐ 39 | AI-powered Linux terminal (Gemini AI) |
+| [📚 The-PenTrix-30-Days](https://github.com/mizazhaider-ceh/The-PenTrix-30-Days) | ⭐ 10 | 30-day hands-on pentesting course |
+| [🕵️ Intel-Scan](https://github.com/mizazhaider-ceh/Intel-Scan) | ⭐ 7 | OSINT framework with CLI + web GUI |
+| [💻 Ai-CMD-X](https://github.com/mizazhaider-ceh/Ai-CMD-X) | ⭐ 6 | AI-powered Windows terminal |
+
+---
+
+## 🛠️ Arsenal
 
 <div align="center">
-<img src="https://streak-stats.demolab.com?user=mizazhaider-ceh&theme=dark&hide_border=true&border_radius=10&date_format=j%20M%5B%20Y%5D&currStreakLabel=00ffcc&sideNums=00ffcc" />
+
+**Offensive & Recon**
+
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=portswigger&logoColor=white)
+![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-004170?style=for-the-badge&logo=nmap&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+
+**Languages & Dev**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+
+**AI & Automation**
+
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Gemini_AI-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude_AI-CC785C?style=for-the-badge&logo=anthropic&logoColor=white)
+
 </div>
 
 ---
 
-## 🐍 Watch the Snake Eat My Contributions
+## 📊 GitHub Stats
 
 <div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=mizazhaider-ceh&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=FF4444&text_color=ffffff" width="48%" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=mizazhaider-ceh&theme=radical&hide_border=true&background=0D1117&ring=00D4FF&fire=FF4444&currStreakLabel=00D4FF" width="48%" />
+
+<br/><br/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mizazhaider-ceh&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=00D4FF&text_color=ffffff" width="40%" />
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mizazhaider-ceh/mizazhaider-ceh/output/github-snake-dark.svg" />
 <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mizazhaider-ceh/mizazhaider-ceh/output/github-snake.svg" />
 <img src="https://raw.githubusercontent.com/mizazhaider-ceh/mizazhaider-ceh/output/github-snake.svg" alt="snake eating my contributions" />
 </picture>
+
 </div>
 
 ---
 
-## 🖥️ Current Focus
-
-```
-┌─[izaz@pentrix]─[~]
-└──╼ $ cat current_focus.txt
-
-  [•] Offensive security tooling — scanners, recon automation
-  [•] Forensic Analysis — disk imaging, write blockers, hash chains
-  [•] AI × Security — intelligent pentesting workflows
-  [•] Documenting every lab as an in-depth GitHub write-up
-  [•] Open to collabs: CTFs, security tooling, research
-```
-
----
-
-## 🌐 Connect With Me
+## 🌐 Connect
 
 <div align="center">
 
@@ -126,16 +136,20 @@ Currently: bug bounty hunter, AI security researcher, and full-time *"why does t
 [![Portfolio](https://img.shields.io/badge/Portfolio-mizazhaider--ceh.dev-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.mizazhaider-ceh.dev/)
 [![Email](https://img.shields.io/badge/Email-mizazhaiderceh@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mizazhaiderceh@gmail.com)
 
-*The best way to reach me is right here on GitHub — open an issue, start a discussion, or just say hi. 👋*
-
 </div>
 
 ---
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=footer" />
+```
+╔══════════════════════════════════════════════╗
+║          MIH X01  ·  PenTrix                ║
+║   Cybersecurity · Offensive AI · Research   ║
+║        "Hack to Learn. Learn to Protect."   ║
+╚══════════════════════════════════════════════╝
+```
 
-⭐ *If you like my work, a star is the cheapest coffee you can buy me.* ☕
+*Muhammad Izaz Haider — CEH | Bug Bounty Hunter | Red Teamer*
 
 </div>
