@@ -55,17 +55,20 @@ query($login: String!, $cursor: String) {
 """
 
 BG = "#0D1117"
+ACC = {"gold": "#F5C451", "silver": "#D7DEE6", "bronze": "#E2A06B", "cyan": "#22D3EE", "violet": "#A78BFA",
+       "amber": "#FBBF24", "crimson": "#FF5C6C", "blue": "#4CA3FF", "green": "#5CFF7E"}
 RED, RED2, GOLD, STEEL, MUTED, TEXT, SUB = "#1FC94A", "#5CFF7E", "#ACFFBA", "#2E382F", "#BAC4BD", "#FAFCFA", "#E4EAE6"
 MONO = "'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace"
 SANS = "'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif"
 DEFS = f'''<defs>
 <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".46" stop-color="#E9ECEA"/><stop offset=".54" stop-color="#B9C1BC"/><stop offset="1" stop-color="#F2F4F6"/></linearGradient>
-<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2FFF5"/><stop offset=".45" stop-color="#B8FFC4"/><stop offset=".55" stop-color="#4BEA72"/><stop offset="1" stop-color="#C9FFD4"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF6D6"/><stop offset=".45" stop-color="#F5C451"/><stop offset=".55" stop-color="#B7791F"/><stop offset="1" stop-color="#FBE3A0"/></linearGradient>
 <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141A16"/><stop offset="1" stop-color="#070A08"/></linearGradient>
 <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{RED}" stop-opacity="0"/><stop offset=".5" stop-color="{RED2}"/><stop offset="1" stop-color="{RED}" stop-opacity="0"/></linearGradient>
 <linearGradient id="goldedge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{GOLD}" stop-opacity="0"/><stop offset=".5" stop-color="{GOLD}"/><stop offset="1" stop-color="{GOLD}" stop-opacity="0"/></linearGradient>
 <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#fff" opacity=".045"/></pattern>
+<linearGradient id="bronze" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE3C9"/><stop offset=".45" stop-color="#E2A06B"/><stop offset=".55" stop-color="#8A4B1C"/><stop offset="1" stop-color="#F2C29A"/></linearGradient>
+''' + ''.join(f'<linearGradient id="e-{k}" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{v}" stop-opacity="0"/><stop offset=".5" stop-color="{v}"/><stop offset="1" stop-color="{v}" stop-opacity="0"/></linearGradient>' for k, v in ACC.items()) + f'''<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#fff" opacity=".045"/></pattern>
 </defs>'''
 
 
@@ -139,18 +142,19 @@ def render_stats(d):
            f'<text x="56" y="52" font-family="{MONO}" font-size="14" font-weight="700" letter-spacing="3" fill="{RED2}">// TELEMETRY.LIVE</text>',
            f'<circle cx="1144" cy="47" r="6" fill="{RED2}"><animate attributeName="opacity" values="1;.2;1" dur="1.6s" repeatCount="indefinite"/></circle>',
            f'<text x="1128" y="52" text-anchor="end" font-family="{MONO}" font-size="13" fill="{MUTED}">auto-synced {esc(d["updated"])}</text>']
-    tiles = [("STARS EARNED", d["stars"], "across public repos"), ("FORKS", d["forks"], "community copies"),
-             ("PUBLIC REPOS", d["repos"], "tools · labs · guides"), ("CONTRIBUTIONS", d.get("contributions"), "last 12 months"),
-             ("FOLLOWERS", d["followers"], "on GitHub")]
+    tiles = [("STARS EARNED", d["stars"], "across public repos", "gold"), ("FORKS", d["forks"], "community copies", "cyan"),
+             ("PUBLIC REPOS", d["repos"], "tools · labs · guides", "green"), ("CONTRIBUTIONS", d.get("contributions"), "last 12 months", "violet"),
+             ("FOLLOWERS", d["followers"], "on GitHub", "blue")]
     tw, gap, x0, y0 = 208, 12, 56, 76
-    for i, (label, val, sub) in enumerate(tiles):
+    for i, (label, val, sub, ak) in enumerate(tiles):
         x = x0 + i * (tw + gap)
         b = f"{0.15 + i*0.12:.2f}s"
         out.append(f'''<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="{b}" dur=".6s" fill="freeze"/>
 <animateTransform attributeName="transform" type="translate" from="0 14" to="0 0" begin="{b}" dur=".6s" fill="freeze"/>
 <rect x="{x}" y="{y0}" width="{tw}" height="132" rx="12" fill="#0A0F0B" stroke="{STEEL}"/>
-<rect x="{x+20}" y="{y0}" width="{tw-40}" height="3" fill="url(#edge)"/>
-<text x="{x+20}" y="{y0+32}" font-family="{MONO}" font-size="13.5" font-weight="700" letter-spacing="2" fill="{MUTED}">{label}</text>
+<rect x="{x+20}" y="{y0}" width="{tw-40}" height="3" fill="url(#e-{ak})"/>
+<rect x="{x}" y="{y0}" width="{tw}" height="132" rx="12" fill="{ACC[ak]}" opacity=".04"/>
+<text x="{x+20}" y="{y0+32}" font-family="{MONO}" font-size="13.5" font-weight="700" letter-spacing="2" fill="{ACC[ak]}">{label}</text>
 <text x="{x+20}" y="{y0+88}" font-family="{SANS}" font-size="48" font-weight="900" fill="url(#silver)">{fmt(val)}</text>
 <text x="{x+20}" y="{y0+114}" font-family="{MONO}" font-size="13.5" fill="{SUB}">{esc(sub)}</text></g>''')
     langs = sorted(d["languages"].items(), key=lambda kv: -kv[1]["size"])
@@ -180,10 +184,10 @@ def render_stats(d):
 def render_featured(rank, name, kicker, desc, tags, info):
     W, H = 1200, 262
     x, y, w, h = 24, 8, 1152, 236
-    gold = rank == 1
-    acc = GOLD if gold else RED2
-    fill = "url(#gold)" if gold else "url(#silver)"
-    edge = "url(#goldedge)" if gold else "url(#edge)"
+    medal = ["gold", "silver", "bronze"][rank - 1]
+    acc = ACC[medal]
+    fill = f"url(#{medal})"
+    edge = f"url(#e-{medal})"
     cy = y + h / 2
     lines = "".join(f'<text x="196" y="{y+122+j*27}" font-family="{SANS}" font-size="18" fill="{SUB}">{esc(l)}</text>'
                     for j, l in enumerate(wrap(desc, 76)[:3]))
