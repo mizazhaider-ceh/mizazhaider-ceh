@@ -4,8 +4,7 @@ white background, in GitHub light or dark mode."""
 import re, sys
 
 src_path, out_path = sys.argv[1], sys.argv[2]
-light = len(sys.argv) > 3 and sys.argv[3] == "light"
-BG, PANEL, BORDER = ("#FFFFFF", "#F7FAF8", "#D3DCD6") if light else ("#0D1117", "#0A0F0B", "#283028")
+BG, PANEL, BORDER = "#0D1117", "#0A0F0B", "#283028"
 src = open(src_path).read()
 head = re.search(r"<svg[^>]*>", src)
 vb = re.search(r'viewBox="([^"]+)"', head.group(0)).group(1).split()
