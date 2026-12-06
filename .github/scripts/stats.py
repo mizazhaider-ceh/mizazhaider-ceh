@@ -51,13 +51,13 @@ query($login: String!, $cursor: String) {
 """
 
 BG = "#0D1117"
-RED, RED2, GOLD, STEEL, MUTED, TEXT, SUB = "#E0242F", "#FF3B47", "#E3B341", "#2A2F38", "#9AA3AE", "#EEF1F4", "#C3CAD3"
+RED, RED2, GOLD, STEEL, MUTED, TEXT, SUB = "#1FC94A", "#5CFF7E", "#ACFFBA", "#2E382F", "#BAC4BD", "#FAFCFA", "#E4EAE6"
 MONO = "'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace"
 SANS = "'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif"
 DEFS = f'''<defs>
-<linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".46" stop-color="#D8DCE2"/><stop offset=".54" stop-color="#8A929C"/><stop offset="1" stop-color="#F2F4F6"/></linearGradient>
-<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF4C7"/><stop offset=".5" stop-color="#E3B341"/><stop offset=".55" stop-color="#A87A12"/><stop offset="1" stop-color="#F5D77A"/></linearGradient>
-<linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#161A21"/><stop offset="1" stop-color="#090B0F"/></linearGradient>
+<linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".46" stop-color="#E9ECEA"/><stop offset=".54" stop-color="#B9C1BC"/><stop offset="1" stop-color="#F2F4F6"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2FFF5"/><stop offset=".45" stop-color="#B8FFC4"/><stop offset=".55" stop-color="#4BEA72"/><stop offset="1" stop-color="#C9FFD4"/></linearGradient>
+<linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141A16"/><stop offset="1" stop-color="#070A08"/></linearGradient>
 <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{RED}" stop-opacity="0"/><stop offset=".5" stop-color="{RED2}"/><stop offset="1" stop-color="{RED}" stop-opacity="0"/></linearGradient>
 <linearGradient id="goldedge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{GOLD}" stop-opacity="0"/><stop offset=".5" stop-color="{GOLD}"/><stop offset="1" stop-color="{GOLD}" stop-opacity="0"/></linearGradient>
 <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
@@ -144,18 +144,18 @@ def render_stats(d):
         b = f"{0.15 + i*0.12:.2f}s"
         out.append(f'''<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="{b}" dur=".6s" fill="freeze"/>
 <animateTransform attributeName="transform" type="translate" from="0 14" to="0 0" begin="{b}" dur=".6s" fill="freeze"/>
-<rect x="{x}" y="{y0}" width="{tw}" height="132" rx="12" fill="#0B0D11" stroke="{STEEL}"/>
+<rect x="{x}" y="{y0}" width="{tw}" height="132" rx="12" fill="#0A0F0B" stroke="{STEEL}"/>
 <rect x="{x+20}" y="{y0}" width="{tw-40}" height="3" fill="url(#edge)"/>
-<text x="{x+20}" y="{y0+32}" font-family="{MONO}" font-size="12.5" font-weight="700" letter-spacing="2" fill="{MUTED}">{label}</text>
+<text x="{x+20}" y="{y0+32}" font-family="{MONO}" font-size="13.5" font-weight="700" letter-spacing="2" fill="{MUTED}">{label}</text>
 <text x="{x+20}" y="{y0+88}" font-family="{SANS}" font-size="48" font-weight="900" fill="url(#silver)">{fmt(val)}</text>
-<text x="{x+20}" y="{y0+114}" font-family="{MONO}" font-size="12.5" fill="{SUB}">{esc(sub)}</text></g>''')
+<text x="{x+20}" y="{y0+114}" font-family="{MONO}" font-size="13.5" fill="{SUB}">{esc(sub)}</text></g>''')
     langs = sorted(d["languages"].items(), key=lambda kv: -kv[1]["size"])
     top, rest = langs[:7], langs[7:]
     total = sum(v["size"] for _, v in langs) or 1
     if rest:
         top.append(("Other", {"size": sum(v["size"] for _, v in rest), "color": "#4B5260"}))
     by = 254
-    out.append(f'<text x="56" y="{by-14}" font-family="{MONO}" font-size="12.5" font-weight="700" letter-spacing="2" fill="{MUTED}">TOP LANGUAGES · {esc(d["lang_basis"])}</text>')
+    out.append(f'<text x="56" y="{by-14}" font-family="{MONO}" font-size="13.5" font-weight="700" letter-spacing="2" fill="{MUTED}">TOP LANGUAGES · {esc(d["lang_basis"])}</text>')
     out.append(f'<clipPath id="barclip"><rect x="56" y="{by}" width="1088" height="14" rx="7"/></clipPath>'
                f'<rect x="56" y="{by}" width="1088" height="14" rx="7" fill="#1A1E25"/><g clip-path="url(#barclip)">')
     x = 56.0
@@ -181,30 +181,30 @@ def render_featured(rank, name, kicker, desc, tags, info):
     fill = "url(#gold)" if gold else "url(#silver)"
     edge = "url(#goldedge)" if gold else "url(#edge)"
     cy = y + h / 2
-    lines = "".join(f'<text x="196" y="{y+122+j*27}" font-family="{SANS}" font-size="17" fill="{SUB}">{esc(l)}</text>'
+    lines = "".join(f'<text x="196" y="{y+122+j*27}" font-family="{SANS}" font-size="18" fill="{SUB}">{esc(l)}</text>'
                     for j, l in enumerate(wrap(desc, 76)[:3]))
     tx, tg = 196, []
     for t in tags:
         tw = len(t) * 8.1 + 26
-        tg.append(f'<rect x="{tx:.0f}" y="{y+h-46}" width="{tw:.0f}" height="28" rx="14" fill="#14171D" stroke="{STEEL}"/>'
-                  f'<text x="{tx+tw/2:.0f}" y="{y+h-27}" text-anchor="middle" font-family="{MONO}" font-size="13" fill="#D3D8DF">{esc(t)}</text>')
+        tg.append(f'<rect x="{tx:.0f}" y="{y+h-46}" width="{tw:.0f}" height="28" rx="14" fill="#101612" stroke="{STEEL}"/>'
+                  f'<text x="{tx+tw/2:.0f}" y="{y+h-27}" text-anchor="middle" font-family="{MONO}" font-size="13" fill="#F0F4F1">{esc(t)}</text>')
         tx += tw + 9
     disp = name.replace("-of-Practical-Pentesting", "")
     body = f'''
 <rect x="{x}" y="{y}" width="{w}" height="{h}" rx="18" fill="url(#panel)" stroke="{STEEL}"/>
 <rect x="{x}" y="{y}" width="{w}" height="{h}" rx="18" fill="url(#sheen)"><animate attributeName="x" values="{x-w};{x+w}" dur="6s" begin="{rank*.8}s" repeatCount="indefinite"/></rect>
 <rect x="{x+28}" y="{y}" width="{w-56}" height="3" fill="{edge}"/>
-<circle cx="110" cy="{cy}" r="56" fill="#0B0D11" stroke="{acc}" stroke-opacity=".3" stroke-width="2"/>
+<circle cx="110" cy="{cy}" r="56" fill="#0A0F0B" stroke="{acc}" stroke-opacity=".3" stroke-width="2"/>
 <circle cx="110" cy="{cy}" r="56" fill="none" stroke="{acc}" stroke-width="3" stroke-linecap="round" stroke-dasharray="60 292"><animateTransform attributeName="transform" type="rotate" from="0 110 {cy}" to="360 110 {cy}" dur="6s" repeatCount="indefinite"/></circle>
 <text x="110" y="{cy+8}" text-anchor="middle" font-family="{SANS}" font-size="46" font-weight="900" fill="{fill}">#{rank}</text>
-<text x="110" y="{cy+34}" text-anchor="middle" font-family="{MONO}" font-size="10.5" font-weight="700" letter-spacing="2" fill="{acc}">TOP RATED</text>
+<text x="110" y="{cy+34}" text-anchor="middle" font-family="{MONO}" font-size="11.5" font-weight="700" letter-spacing="2" fill="{acc}">TOP RATED</text>
 <text x="196" y="{y+46}" font-family="{MONO}" font-size="13" font-weight="700" letter-spacing="2.5" fill="{acc}">{esc(kicker)}</text>
 <text x="196" y="{y+88}" font-family="{SANS}" font-size="34" font-weight="900" fill="url(#silver)">{esc(disp)}</text>
 {lines}{"".join(tg)}
 <line x1="944" y1="{y+30}" x2="944" y2="{y+h-30}" stroke="{STEEL}"/>
-<text x="1144" y="{y+58}" text-anchor="end" font-family="{MONO}" font-size="12.5" font-weight="700" letter-spacing="2" fill="{MUTED}">STARS · LIVE</text>
+<text x="1144" y="{y+58}" text-anchor="end" font-family="{MONO}" font-size="13.5" font-weight="700" letter-spacing="2" fill="{MUTED}">STARS · LIVE</text>
 <text x="1144" y="{y+118}" text-anchor="end" font-family="{SANS}" font-size="56" font-weight="900" fill="{fill}">★ {fmt(info.get("stars"))}</text>
-<text x="1144" y="{y+168}" text-anchor="end" font-family="{MONO}" font-size="12.5" font-weight="700" letter-spacing="2" fill="{MUTED}">FORKS</text>
+<text x="1144" y="{y+168}" text-anchor="end" font-family="{MONO}" font-size="13.5" font-weight="700" letter-spacing="2" fill="{MUTED}">FORKS</text>
 <text x="1144" y="{y+206}" text-anchor="end" font-family="{SANS}" font-size="32" font-weight="800" fill="url(#silver)">{fmt(info.get("forks"))}</text>
 {runner(x, y, w, h, 18, dur=9, seg=240, color=acc)}'''
     return frame(W, H, body)

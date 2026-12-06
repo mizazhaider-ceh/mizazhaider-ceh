@@ -15,7 +15,7 @@ ih = iw * vh / vw
 H = round(8 + 24 + ih + 24 + 24)
 out = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">'
        f'<rect width="{W}" height="{H}" fill="#0D1117"/>'
-       f'<rect x="{pad}" y="8" width="{W-2*pad}" height="{H-32}" rx="18" fill="#0F1218" stroke="#2A2F38"/>'
+       f'<rect x="{pad}" y="8" width="{W-2*pad}" height="{H-32}" rx="18" fill="#0A0F0B" stroke="#283028"/>'
        f'<svg x="{pad+24}" y="32" width="{iw:.1f}" height="{ih:.1f}" viewBox="{vx} {vy} {vw} {vh}">{inner}</svg></svg>')
 open(out_path, "w").write(out)
 print(f"framed {src_path} -> {out_path} ({W}x{H})")
