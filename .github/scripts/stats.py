@@ -14,7 +14,11 @@ import argparse
 import datetime as dt
 import json
 import os
+import sys
 import urllib.request
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from theme import to_light  # noqa: E402
 from xml.sax.saxutils import escape as esc
 
 LOGIN = "mizazhaider-ceh"
@@ -226,11 +230,14 @@ def main():
         d = fetch(a.user, token)
     d.setdefault("updated", dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"))
     os.makedirs(f"{a.root}/assets/cards", exist_ok=True)
-    with open(f"{a.root}/assets/stats.svg", "w") as f:
-        f.write(render_stats(d))
+    outputs = {"stats.svg": render_stats(d)}
     for rank, (name, kicker, desc, tags) in enumerate(FEATURED, start=1):
-        with open(f"{a.root}/assets/cards/featured-{rank}.svg", "w") as f:
-            f.write(render_featured(rank, name, kicker, desc, tags, d.get("repo_map", {}).get(name, {})))
+        outputs[f"cards/featured-{rank}.svg"] = render_featured(rank, name, kicker, desc, tags, d.get("repo_map", {}).get(name, {}))
+    for rel, svg in outputs.items():
+        for base, content in ((f"{a.root}/assets", svg), (f"{a.root}/assets/light", to_light(svg))):
+            os.makedirs(os.path.dirname(f"{base}/{rel}"), exist_ok=True)
+            with open(f"{base}/{rel}", "w") as f:
+                f.write(content)
     print(f"telemetry: {d['stars']} stars · {d['repos']} repos · {d.get('contributions')} contributions")
 
 

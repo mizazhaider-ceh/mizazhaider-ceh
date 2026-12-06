@@ -8,6 +8,7 @@ on:
     branches: [main]
     paths:
       - ".github/scripts/stats.py"
+      - ".github/scripts/theme.py"
       - "README.md"
       - ".github/workflows/profile-stats.yml"
 
@@ -33,9 +34,9 @@ jobs:
         run: python .github/scripts/stats.py --user "${{ github.repository_owner }}"
       - name: Commit if changed
         run: |
-          if git diff --quiet -- assets/stats.svg assets/cards; then echo "no change"; exit 0; fi
+          if git diff --quiet -- assets/stats.svg assets/cards assets/light; then echo "no change"; exit 0; fi
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/stats.svg assets/cards/featured-*.svg
+          git add assets/stats.svg assets/cards/featured-*.svg assets/light
           git commit -m "chore(telemetry): refresh stats card [skip ci]"
           git push

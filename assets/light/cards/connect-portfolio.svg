@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="156" viewBox="0 0 400 156"><defs>
+<linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B4540"/><stop offset=".46" stop-color="#1F2622"/><stop offset=".54" stop-color="#0B0F0D"/><stop offset="1" stop-color="#2C3530"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22C55E"/><stop offset=".46" stop-color="#16A34A"/><stop offset=".54" stop-color="#0B6E2C"/><stop offset="1" stop-color="#15803D"/></linearGradient>
+<linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F2F6F3"/></linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#14823A" stop-opacity="0"/><stop offset=".5" stop-color="#15A046"/><stop offset="1" stop-color="#14823A" stop-opacity="0"/></linearGradient>
+<linearGradient id="goldedge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0E8A36" stop-opacity="0"/><stop offset=".5" stop-color="#0E8A36"/><stop offset="1" stop-color="#0E8A36" stop-opacity="0"/></linearGradient>
+<linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#16A34A" stop-opacity=".06"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#0D1117" opacity=".06"/></pattern></defs><rect width="400" height="156" fill="#FFFFFF"/><rect width="400" height="156" fill="url(#dots)"/>
+<rect x="8" y="8" width="368" height="132" rx="16" fill="url(#panel)" stroke="#D3DCD6"/>
+<rect x="8" y="8" width="368" height="132" rx="16" fill="url(#sheen)"><animate attributeName="x" values="-360;376" dur="4s" begin="1.2s" repeatCount="indefinite"/></rect>
+<rect x="32" y="8" width="320" height="3" fill="url(#edge)"/>
+<rect x="32" y="44" width="60" height="60" rx="14" fill="#E8F6EC" stroke="#14823A" stroke-opacity=".55"/><g transform="translate(42.8 54.8) scale(1.558)" fill="none" stroke="#15A046" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></g>
+<text x="110" y="70" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="23" font-weight="800" letter-spacing="2" fill="url(#silver)">PORTFOLIO</text>
+<text x="110" y="100" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="15" fill="#0D1117">mizazhaider-ceh.dev</text>
+<text x="352" y="50" text-anchor="end" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="20" fill="#15A046">↗<animate attributeName="opacity" values="1;.3;1" dur="2s" begin="0.6s" repeatCount="indefinite"/></text>
+<rect x="8" y="8" width="368" height="132" rx="16" fill="none" stroke="#15A046" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="100 1000"><animate attributeName="stroke-dashoffset" from="0" to="-1100" dur="6s" begin="1.8s" repeatCount="indefinite"/></rect></svg>

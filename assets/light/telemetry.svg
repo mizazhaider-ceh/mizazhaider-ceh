@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="104" viewBox="0 0 1200 104"><defs>
+<linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B4540"/><stop offset=".46" stop-color="#1F2622"/><stop offset=".54" stop-color="#0B0F0D"/><stop offset="1" stop-color="#2C3530"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22C55E"/><stop offset=".46" stop-color="#16A34A"/><stop offset=".54" stop-color="#0B6E2C"/><stop offset="1" stop-color="#15803D"/></linearGradient>
+<linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F2F6F3"/></linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#14823A" stop-opacity="0"/><stop offset=".5" stop-color="#15A046"/><stop offset="1" stop-color="#14823A" stop-opacity="0"/></linearGradient>
+<linearGradient id="goldedge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0E8A36" stop-opacity="0"/><stop offset=".5" stop-color="#0E8A36"/><stop offset="1" stop-color="#0E8A36" stop-opacity="0"/></linearGradient>
+<linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#16A34A" stop-opacity=".06"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#0D1117" opacity=".06"/></pattern></defs><rect width="1200" height="104" fill="#FFFFFF"/><rect width="1200" height="104" fill="url(#dots)"/>
+<text x="24" y="58" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="32" font-weight="700" fill="#15A046">06</text>
+<text x="84" y="58" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="32" font-weight="800" letter-spacing="5" fill="url(#silver)">TELEMETRY<animate attributeName="opacity" values="1;1;.35;1;1;.6;1" keyTimes="0;.86;.87;.88;.93;.94;1" dur="7s" repeatCount="indefinite"/></text>
+<text x="86" y="86" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="14" fill="#57625B">$ watch -n 86400 github.stats<tspan fill="#15A046">█<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></tspan></text>
+<line x1="349" y1="47" x2="1176" y2="47" stroke="#D3DCD6" stroke-width="1.5"/>
+<rect x="349" y="46" width="140" height="3" rx="1.5" fill="url(#edge)"><animate attributeName="x" values="349;1036;349" dur="6s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/></rect>
+<path d="M1176 39v16M1170 39v16" stroke="#14823A" stroke-width="2"/></svg>
